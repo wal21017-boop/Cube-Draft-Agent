@@ -1,0 +1,58 @@
+// Cube Draft Lab - Seat 2
+// Mainboard
+1 Soulherder
+1 Aang, Swift Savior
+1 Emancipation Angel
+1 Brazen Borrower
+1 Consider the Prime Directive
+1 Aven Interrupter
+1 Cunning Rhetoric
+1 Merieke Ri Berit
+1 Invasion of Amonkhet
+1 Mercurial Spelldancer
+1 Invasion of Gobakhan
+1 Thundertrap Trainer
+1 Siphon Insight
+1 Fblthp, Impossibly Lost
+1 Glimpse of Freedom
+1 Azorius Charm
+1 Talisman of Progress
+1 Arcane Denial
+1 Talisman of Impulse
+1 Mu Yanling, Wind Rider
+1 Blink
+1 Angel of the Dire Hour
+1 Beluna's Gatekeeper
+1 Raffine's Tower
+1 Hallowed Fountain
+1 Watery Grave
+1 Flooded Strand
+1 Polluted Delta
+1 Meticulous Archive
+4 Island
+4 Plains
+3 Swamp
+
+// Sideboard
+1 Three Steps Ahead
+1 Ponder
+1 Consider
+1 Aang, at the Crossroads
+1 Metamorphic Blast
+1 Restoration Angel
+1 Aerial Extortionist
+1 Cavalier of Dawn
+1 Dazzling Sphinx
+1 Ensign Pavel Chekov
+1 Ghired, Conclave Exile
+1 The Mimeoplasm
+1 Blessed Sanctuary
+1 Suspend
+1 Quintorius, Loremaster
+1 Jalira, Master Polymorphist
+1 Summon: Brynhildr
+1 Jeskai Charm
+1 Outcaster Trailblazer
+1 Punishing Punch
+1 Make Your Own Luck
+1 Riku of Two Reflections

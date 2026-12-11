@@ -1,0 +1,58 @@
+// Cube Draft Lab - Seat 5
+// Mainboard
+1 Sword of Body and Mind
+1 Guardian of Faith
+1 Clifftop Lookout
+1 Fishing Gear
+1 Aether Channeler
+1 Dream Fracture
+1 Donatello, Gadget Master
+1 Enduring Vitality
+1 Sword of Forge and Frontier
+1 Nimble Brigand
+1 Boros Fury-Shield
+1 Talisman of Indulgence
+1 Battle Menu
+1 Talisman of Dominance
+1 Bilbo, Luckwearer
+1 Thassa's Intervention
+1 Shoreline Looter
+1 Moonsilver Key
+1 Contest of Claws
+1 Silent Hallcreeper
+1 Azure Beastbinder
+1 Commit // Memory
+1 Sublime Epiphany
+1 Spara's Headquarters
+1 Hallowed Fountain
+1 Temple Garden
+1 Flooded Strand
+1 Windswept Heath
+1 Meticulous Archive
+4 Island
+4 Forest
+3 Plains
+
+// Sideboard
+1 Thassa, Deep-Dwelling
+1 Polymorph
+1 Shifting Shadow
+1 Gonti, Night Minister
+1 Roon of the Hidden Realm
+1 Calibrated Blast
+1 Felothar, Dawn of the Abzan
+1 Reconnaissance Partition
+1 Solemn Simulacrum
+1 Swords to Plowshares
+1 Wandering Archaic
+1 Pongify
+1 Arcbound Crusher
+1 Squirrel Sanctuary
+1 Dead Man's Chest
+1 Hinata, Dawn-Crowned
+1 Thragtusk
+1 Carrionette
+1 Start // Finish
+1 Crashing Footfalls
+1 Court of Locthwain
+1 Lorehold Archivist

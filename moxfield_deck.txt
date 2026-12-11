@@ -1,0 +1,60 @@
+// Cube Draft Lab - Seat 1
+// Mainboard
+1 Calibrated Blast
+1 Galestrike
+1 Blight Mound
+1 Perplex
+1 Tsagan, Raider Warlord
+1 Felothar, Dawn of the Abzan
+1 Villainous Wealth
+1 Aang, Swift Savior
+1 Charforger
+1 Elite Spellbinder
+1 Invasion of Amonkhet
+1 Outcaster Trailblazer
+1 Forensic Gadgeteer
+1 Talisman of Resilience
+1 Blood Artist
+1 Aberrant
+1 Accursed Marauder
+1 Battle Menu
+1 Consult the Star Charts
+1 Fblthp, Impossibly Lost
+1 Thundertrap Trainer
+1 Moonsilver Key
+1 Binding the Old Gods
+1 Raffine's Tower
+1 Hallowed Fountain
+1 Watery Grave
+1 Flooded Strand
+1 Polluted Delta
+1 Meticulous Archive
+3 Island
+2 Forest
+2 Plains
+2 Mountain
+2 Swamp
+
+// Sideboard
+1 Condemn
+1 Gutterbones
+1 Cavalier of Night
+1 Crashing Footfalls
+1 Bismuth Mindrender
+1 Aurora Phoenix
+1 Wayfarer's Bauble
+1 Thragtusk
+1 Path to Exile
+1 Giant Killer
+1 Thalia and The Gitrog Monster
+1 Chaos Defiler
+1 Venerated Stormsinger
+1 Inevitable Defeat
+1 Restoration Angel
+1 Goblin Welder
+1 Demonic Junker
+1 Daretti, Rocketeer Engineer
+1 Prismatic Ending
+1 Fury
+1 Consider
+1 Capricious Hellraiser

@@ -1,0 +1,427 @@
+{
+  "state": "draft_state.json",
+  "valid": true,
+  "errors": [],
+  "settings": {
+    "players": 4,
+    "packs": 3,
+    "pack_size": 15,
+    "finished": true
+  },
+  "history_entries": 45,
+  "pass_directions": {
+    "left": 24,
+    "right": 21
+  },
+  "fallback_picks": 180,
+  "seats": [
+    {
+      "seat": 1,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 14,
+        "U": 12,
+        "B": 16,
+        "R": 7,
+        "G": 7
+      },
+      "lands": 1,
+      "cards": [
+        "Mairsil, the Pretender",
+        "Giant Killer",
+        "Dion, Bahamut's Dominant",
+        "Gonti, Night Minister",
+        "Valorous Stance",
+        "Indomitable Creativity",
+        "The Legend of Kuruk",
+        "Arcbound Crusher",
+        "Flickerwisp",
+        "Guardian of Faith",
+        "Reconnaissance Partition",
+        "Helpful Hunter",
+        "Venerated Stormsinger",
+        "Sword of the Animist",
+        "Compel Brutality",
+        "Villainous Wealth",
+        "Fangkeeper's Familiar",
+        "Azorius Charm",
+        "Mai and Zuko",
+        "Blightwing Bandit",
+        "Sunfall",
+        "Depower",
+        "Blessed Ghoul",
+        "Stingerback Terror",
+        "Automated Warfare System",
+        "Viscera Seer",
+        "Arcbound Slith",
+        "Hypergenesis",
+        "Carrion Feeder",
+        "Pompous Battlemage",
+        "Gonti, Canny Acquisitor",
+        "Obscura Charm",
+        "Felothar, Dawn of the Abzan",
+        "Kotis, the Fangkeeper",
+        "Kykar, Wind's Fury",
+        "Get Lost",
+        "Blur",
+        "Vat of Rebirth",
+        "Elite Spellbinder",
+        "Witch Enchanter",
+        "Pongify",
+        "Dream-Thief's Bandana",
+        "Anointed Peacekeeper",
+        "Shifting Shadow",
+        "Ornithopter of Paradise"
+      ]
+    },
+    {
+      "seat": 2,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 6,
+        "U": 9,
+        "B": 9,
+        "R": 15,
+        "G": 6
+      },
+      "lands": 0,
+      "cards": [
+        "Forensic Gadgeteer",
+        "Dreadhorde Butcher",
+        "Lorehold Archivist",
+        "Disa the Restless",
+        "Slickshot Show-Off",
+        "Kirk, Commanding Officer",
+        "Moonsilver Key",
+        "Silent Hallcreeper",
+        "Fury",
+        "Lightning Axe",
+        "Glamdring",
+        "Lost Jitte",
+        "Inevitable Betrayal",
+        "Magmablood Archaic",
+        "Leonardo, Worldly Warrior",
+        "Pactdoll Terror",
+        "Chaos Defiler",
+        "Demonic Junker",
+        "Galestrike",
+        "Calibrated Blast",
+        "Chaos Warp",
+        "Greedy Freebooter",
+        "Faerie Artisans",
+        "Think Twice",
+        "Countryside Crusher",
+        "Talisman of Progress",
+        "Enduring Vitality",
+        "Repeal",
+        "Vaultborn Tyrant",
+        "Wandering Archaic",
+        "Disciple of the Vault",
+        "Jeskai Charm",
+        "Monastery Swiftspear",
+        "Megatron, Tyrant",
+        "Goblin Guide",
+        "Soul Transfer",
+        "Aether Channeler",
+        "Talisman of Impulse",
+        "Anoint with Affliction",
+        "Talisman of Indulgence",
+        "Beloved Princess",
+        "Wildgrowth Archaic",
+        "Aven Interrupter",
+        "Punishing Punch",
+        "Birds of Paradise"
+      ]
+    },
+    {
+      "seat": 3,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 12,
+        "U": 6,
+        "B": 8,
+        "R": 8,
+        "G": 17
+      },
+      "lands": 0,
+      "cards": [
+        "Leitmotif Composer",
+        "Fecund Greenshell",
+        "Braids, Arisen Nightmare",
+        "Smuggler's Surprise",
+        "Scion of Calamity",
+        "Gemrazer",
+        "Tersa Lightshatter",
+        "Aberrant",
+        "Alesha, Who Smiles at Death",
+        "Thassa, Deep-Dwelling",
+        "Jill, Shiva's Dominant",
+        "Squirrel Sanctuary",
+        "Solemn Simulacrum",
+        "Freestrider Lookout",
+        "Mu Yanling, Wind Rider",
+        "Caesar, Legion's Emperor",
+        "Torsten, Founder of Benalia",
+        "Maelstrom Wanderer",
+        "Primal Druid",
+        "Extraction Integrant",
+        "Blight Mound",
+        "Spinner of Souls",
+        "Bismuth Mindrender",
+        "Feed the Swarm",
+        "Esper Sentinel",
+        "Elvish Visionary",
+        "Haliya, Guided by Light",
+        "Warlock Class",
+        "Emancipation Angel",
+        "Invasion Reinforcements",
+        "Riku of Two Reflections",
+        "Death's Oasis",
+        "Balor",
+        "Amplifire",
+        "Big Game Hunter",
+        "Case of the Gateway Express",
+        "Soul-Scar Mage",
+        "Drizzt Do'Urden",
+        "Azorius Justiciar",
+        "Guide of Souls",
+        "Patchwork Automaton",
+        "Arboreal Grazer",
+        "Huatli's Final Strike",
+        "Overlord of the Mistmoors",
+        "Agent of Treachery"
+      ]
+    },
+    {
+      "seat": 4,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 6,
+        "U": 15,
+        "B": 5,
+        "R": 17,
+        "G": 11
+      },
+      "lands": 1,
+      "cards": [
+        "Gr\u00edma, Saruman's Footman",
+        "Storm-Kiln Artist",
+        "Chiss-Goria, Forge Tyrant",
+        "Consult the Star Charts",
+        "Capricious Hellraiser",
+        "Sunbird's Invocation",
+        "Emeritus of Ideation",
+        "Outrageous Robbery",
+        "Endless Foot Assault",
+        "Donatello, Way with Machines",
+        "Lightning Bolt",
+        "Consider",
+        "Birthing Ritual",
+        "Ensign Pavel Chekov",
+        "Elvish Mystic",
+        "Namor, Atlantean King",
+        "Rift Bolt",
+        "Illuna, Apex of Wishes",
+        "Ghostly Pilferer",
+        "Dollmaker's Shop // Porcelain Gallery",
+        "Search for Tomorrow",
+        "Enraged Flamecaster",
+        "Cindervines",
+        "Arasta of the Endless Web",
+        "Wild Magic Surge",
+        "Hazoret, Godseeker",
+        "Crystal Dragon",
+        "Blessed Sanctuary",
+        "Brass's Tunnel-Grinder",
+        "Lys Alana Informant",
+        "Mercurial Spelldancer",
+        "Etherium-Horn Sorcerer",
+        "Jeskai Revelation",
+        "Deep-Sea Kraken",
+        "Unexpected Results",
+        "Lightning Strike",
+        "Bloodbraid Elf",
+        "Dread Return",
+        "Unholy Heat",
+        "Curate",
+        "Sidisi, Regent of the Mire",
+        "Court of Locthwain",
+        "Casey Jones, Vigilante",
+        "Contest of Claws",
+        "Bloomvine Regent"
+      ]
+    }
+  ],
+  "most_late_picked": [
+    [
+      "Agent of Treachery",
+      1
+    ],
+    [
+      "Anointed Peacekeeper",
+      1
+    ],
+    [
+      "Aven Interrupter",
+      1
+    ],
+    [
+      "Birds of Paradise",
+      1
+    ],
+    [
+      "Birthing Ritual",
+      1
+    ],
+    [
+      "Blessed Sanctuary",
+      1
+    ],
+    [
+      "Bloomvine Regent",
+      1
+    ],
+    [
+      "Brass's Tunnel-Grinder",
+      1
+    ],
+    [
+      "Carrion Feeder",
+      1
+    ],
+    [
+      "Casey Jones, Vigilante",
+      1
+    ],
+    [
+      "Compel Brutality",
+      1
+    ],
+    [
+      "Contest of Claws",
+      1
+    ],
+    [
+      "Elvish Mystic",
+      1
+    ],
+    [
+      "Emancipation Angel",
+      1
+    ],
+    [
+      "Ensign Pavel Chekov",
+      1
+    ],
+    [
+      "Freestrider Lookout",
+      1
+    ],
+    [
+      "Huatli's Final Strike",
+      1
+    ],
+    [
+      "Hypergenesis",
+      1
+    ],
+    [
+      "Inevitable Betrayal",
+      1
+    ],
+    [
+      "Invasion Reinforcements",
+      1
+    ],
+    [
+      "Leonardo, Worldly Warrior",
+      1
+    ],
+    [
+      "Lys Alana Informant",
+      1
+    ],
+    [
+      "Magmablood Archaic",
+      1
+    ],
+    [
+      "Mu Yanling, Wind Rider",
+      1
+    ],
+    [
+      "Ornithopter of Paradise",
+      1
+    ]
+  ],
+  "decks": [
+    {
+      "seat": 1,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 35,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Plains": 2,
+        "Island": 2,
+        "Swamp": 2,
+        "Mountain": 2,
+        "Forest": 2
+      },
+      "source": "fallback"
+    },
+    {
+      "seat": 2,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 34,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Plains": 2,
+        "Island": 3,
+        "Swamp": 2,
+        "Mountain": 2,
+        "Forest": 2
+      },
+      "source": "fallback"
+    },
+    {
+      "seat": 3,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 34,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Plains": 2,
+        "Island": 2,
+        "Swamp": 3,
+        "Mountain": 2,
+        "Forest": 2
+      },
+      "source": "fallback"
+    },
+    {
+      "seat": 4,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 35,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Plains": 2,
+        "Island": 2,
+        "Swamp": 2,
+        "Mountain": 2,
+        "Forest": 2
+      },
+      "source": "fallback"
+    }
+  ]
+}

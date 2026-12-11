@@ -1,0 +1,463 @@
+{
+  "mode": "ai-ai",
+  "actions": [
+    {
+      "index": 1,
+      "turn": 1,
+      "phase": "upkeep",
+      "player": 0,
+      "action": {
+        "mode": "ai-ai",
+        "seed": 168285553739068826,
+        "agent": true
+      },
+      "error": null
+    },
+    {
+      "index": 2,
+      "turn": 1,
+      "phase": "upkeep",
+      "player": 1,
+      "action": {
+        "type": "agent_turn_plan",
+        "actions": []
+      },
+      "error": null
+    },
+    {
+      "index": 3,
+      "turn": 1,
+      "phase": "upkeep",
+      "player": 1,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 4,
+      "turn": 1,
+      "phase": "precombat_main",
+      "player": 2,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 5,
+      "turn": 1,
+      "phase": "precombat_main",
+      "player": 1,
+      "action": {
+        "type": "play_land",
+        "card_id": "85c41fc039a542529c40e0a08d7454c2"
+      },
+      "error": null
+    },
+    {
+      "index": 6,
+      "turn": 1,
+      "phase": "precombat_main",
+      "player": 1,
+      "action": {
+        "type": "tap_mana",
+        "card_id": "85c41fc039a542529c40e0a08d7454c2"
+      },
+      "error": null
+    },
+    {
+      "index": 7,
+      "turn": 1,
+      "phase": "precombat_main",
+      "player": 1,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 8,
+      "turn": 1,
+      "phase": "begin_combat",
+      "player": 2,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 9,
+      "turn": 1,
+      "phase": "begin_combat",
+      "player": 1,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 10,
+      "turn": 1,
+      "phase": "declare_attackers",
+      "player": 2,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 11,
+      "turn": 1,
+      "phase": "declare_attackers",
+      "player": 1,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 12,
+      "turn": 1,
+      "phase": "declare_blockers",
+      "player": 2,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 13,
+      "turn": 1,
+      "phase": "declare_blockers",
+      "player": 1,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 14,
+      "turn": 1,
+      "phase": "combat_damage",
+      "player": 2,
+      "action": {
+        "type": "block",
+        "blocks": {}
+      },
+      "error": null
+    },
+    {
+      "index": 15,
+      "turn": 1,
+      "phase": "end_combat",
+      "player": 1,
+      "action": {
+        "type": "combat_damage"
+      },
+      "error": null
+    },
+    {
+      "index": 16,
+      "turn": 1,
+      "phase": "postcombat_main",
+      "player": 1,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 17,
+      "turn": 1,
+      "phase": "postcombat_main",
+      "player": 1,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 18,
+      "turn": 1,
+      "phase": "end",
+      "player": 2,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 19,
+      "turn": 1,
+      "phase": "end",
+      "player": 1,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    },
+    {
+      "index": 20,
+      "turn": 2,
+      "phase": "upkeep",
+      "player": 2,
+      "action": {
+        "type": "pass"
+      },
+      "error": null
+    }
+  ],
+  "final": {
+    "started": true,
+    "mode": "ai-ai",
+    "seed": 168285553739068826,
+    "agent": true,
+    "turn": 2,
+    "phase": "upkeep",
+    "active_player": 1,
+    "priority_player": 1,
+    "winner": null,
+    "stack": [],
+    "pending_decisions": [],
+    "players": [
+      {
+        "name": "Player 1",
+        "life": 20,
+        "library": 32,
+        "graveyard": 0,
+        "mana": {},
+        "lands_played": 1,
+        "hand": [
+          {
+            "id": "8d175c67c88a4c23810e27d0471f18c2",
+            "name": "Blessed Sanctuary",
+            "type_line": "Enchantment",
+            "mana_cost": "{3}{W}{W}",
+            "oracle_text": "Prevent all noncombat damage that would be dealt to you and creatures you control.\nWhenever a nontoken creature you control enters, create a 2/2 white Unicorn creature token.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "16b4113176494b63806a06a94c30a8d7",
+            "name": "Reconnaissance Partition",
+            "type_line": "Artifact Creature \u2014 Borg",
+            "mana_cost": "{4}",
+            "oracle_text": "This creature enters with two charge counters on it.\n{T}, Remove a counter from this creature: Choose one \u2014\n\u2022 Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.\n\u2022 Draw a card.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "0e8e2eae1bda4f9cbc0c8a955ca09e07",
+            "name": "Stingerback Terror",
+            "type_line": "Creature \u2014 Scorpion Dragon",
+            "mana_cost": "{2}{R}{R}",
+            "oracle_text": "Flying, trample\nThis creature gets -1/-1 for each card in your hand.\nPlot {2}{R} (You may pay {2}{R} and exile this card from your hand. Cast it as a sorcery on a later turn without paying its mana cost. Plot only as a sorcery.)",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "aa3944a3c3be41fd95bc5c8bf5abf3a1",
+            "name": "Endless Foot Assault",
+            "type_line": "Enchantment",
+            "mana_cost": "{2}{W}",
+            "oracle_text": "Squad {1}{W} (As an additional cost to cast this spell, you may pay {1}{W} any number of times. When this enchantment enters, create that many tokens that are copies of it.)\nWhenever you attack, for each opponent, create a 1/1 black Ninja creature token that's tapped and attacking that player.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "f32bef79c4914980b1647f51908c77f5",
+            "name": "Vengeance",
+            "type_line": "Sorcery",
+            "mana_cost": "{3}{W}",
+            "oracle_text": "Destroy target tapped creature.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "593c899268b7415b83d3aaa40093abe0",
+            "name": "Forest",
+            "type_line": "Basic Land \u2014 Forest",
+            "mana_cost": "",
+            "oracle_text": "{T}: Add {G}.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "b080676db98044f0985cf94ef7d0e530",
+            "name": "Aurelia, the Law Above",
+            "type_line": "Legendary Creature \u2014 Angel",
+            "mana_cost": "{3}{R}{W}",
+            "oracle_text": "Flying, vigilance, haste\nWhenever a player attacks with three or more creatures, you draw a card.\nWhenever a player attacks with five or more creatures, Aurelia deals 3 damage to each of your opponents and you gain 3 life.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          }
+        ],
+        "battlefield": [
+          {
+            "id": "85c41fc039a542529c40e0a08d7454c2",
+            "name": "Mountain",
+            "type_line": "Basic Land \u2014 Mountain",
+            "mana_cost": "",
+            "oracle_text": "{T}: Add {R}.",
+            "tapped": true,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": false
+          }
+        ],
+        "exile": []
+      },
+      {
+        "name": "Player 2",
+        "life": 20,
+        "library": 33,
+        "graveyard": 0,
+        "mana": {},
+        "lands_played": 0,
+        "hand": [
+          {
+            "id": "fa55f77230b540a5bf21f62ee02420fc",
+            "name": "Forest",
+            "type_line": "Basic Land \u2014 Forest",
+            "mana_cost": "",
+            "oracle_text": "{T}: Add {G}.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "9d938a8bbfa442b28261b094b233f43f",
+            "name": "Bilbo, Thief in the Night",
+            "type_line": "Legendary Creature \u2014 Halfling Rogue",
+            "mana_cost": "{1}{U}",
+            "oracle_text": "Spells you cast from anywhere other than your hand cost {1} less to cast.\nWhenever Bilbo attacks, you may cast an artifact, instant, or sorcery spell from your graveyard. If an instant or sorcery spell cast this way would be put into your graveyard, exile it instead.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "677e41db709d4dce8cfc8887db846a39",
+            "name": "Warren Soultrader",
+            "type_line": "Creature \u2014 Zombie Goblin Wizard",
+            "mana_cost": "{2}{B}",
+            "oracle_text": "Pay 1 life, Sacrifice another creature: Create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "9c98648d15ee46168df68fb48a3597e9",
+            "name": "Bloodghast",
+            "type_line": "Creature \u2014 Vampire Spirit",
+            "mana_cost": "{B}{B}",
+            "oracle_text": "This creature can't block.\nThis creature has haste as long as an opponent has 10 or less life.\nLandfall \u2014 Whenever a land you control enters, you may return this card from your graveyard to the battlefield.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "735b4b3ecc2243108fb97ddfb1f1686d",
+            "name": "Undercity Sewers",
+            "type_line": "Land \u2014 Island \u2014 Swamp",
+            "mana_cost": "",
+            "oracle_text": "Undercity Sewers enters the battlefield tapped. When Undercity Sewers enters the battlefield, surveil 1. {T}: Add one of the two colors.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "3fe182c0059d4193b854e18d1ab40251",
+            "name": "Island",
+            "type_line": "Basic Land \u2014 Island",
+            "mana_cost": "",
+            "oracle_text": "{T}: Add {U}.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          },
+          {
+            "id": "c2e789f48f1f4643be685fdc6e4b7702",
+            "name": "Breeding Pool",
+            "type_line": "Land \u2014 Forest \u2014 Island",
+            "mana_cost": "",
+            "oracle_text": "When Breeding Pool enters the battlefield, you may pay 2 life. If you don't, it enters the battlefield tapped. {T}: Add one of the two colors.",
+            "tapped": false,
+            "damage": 0,
+            "counters": {},
+            "power": null,
+            "toughness": null,
+            "token": false,
+            "summoning_sick": true
+          }
+        ],
+        "battlefield": [],
+        "exile": []
+      }
+    ],
+    "replay_count": 20,
+    "replay_file": "mtg_replay.json"
+  }
+}

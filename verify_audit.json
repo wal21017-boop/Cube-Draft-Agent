@@ -1,0 +1,427 @@
+{
+  "state": "verify_state.json",
+  "valid": true,
+  "errors": [],
+  "settings": {
+    "players": 4,
+    "packs": 3,
+    "pack_size": 15,
+    "finished": true
+  },
+  "history_entries": 45,
+  "pass_directions": {
+    "left": 24,
+    "right": 21
+  },
+  "fallback_picks": 0,
+  "seats": [
+    {
+      "seat": 1,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 13,
+        "U": 13,
+        "B": 14,
+        "R": 12,
+        "G": 3
+      },
+      "lands": 0,
+      "cards": [
+        "Questing Beast",
+        "Bilbo, Thief in the Night",
+        "Gemrazer",
+        "Patchwork Automaton",
+        "Lilah, Undefeated Slickshot",
+        "Inevitable Betrayal",
+        "Esper Sentinel",
+        "Blur",
+        "Moonsilver Key",
+        "Guide of Souls",
+        "Start // Finish",
+        "Extraction Integrant",
+        "Gutterbones",
+        "Pactdoll Terror",
+        "Lightning Axe",
+        "Opt",
+        "Lightning Bolt",
+        "Carrion Feeder",
+        "Sword of the Animist",
+        "Eddie Brock",
+        "Siphon Insight",
+        "Dreadhorde Butcher",
+        "Lightning Strike",
+        "Lorehold Archivist",
+        "Draconautics Engineer",
+        "Trumpeting Carnosaur",
+        "Casey Jones, Vigilante",
+        "Quintorius, Loremaster",
+        "Warren Soultrader",
+        "Case of the Gateway Express",
+        "Obscura Charm",
+        "Captain James T. Kirk",
+        "Golbez, Crystal Collector",
+        "Azorius Charm",
+        "Aetherspouts",
+        "Missy",
+        "Accursed Marauder",
+        "Greedy Freebooter",
+        "Esper Charm",
+        "Wildgrowth Archaic",
+        "Dimensional Exile",
+        "Realm-Cloaked Giant",
+        "Donatello, Gadget Master",
+        "Aven Interrupter",
+        "Blessed Sanctuary"
+      ]
+    },
+    {
+      "seat": 2,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 10,
+        "U": 9,
+        "B": 9,
+        "R": 15,
+        "G": 11
+      },
+      "lands": 1,
+      "cards": [
+        "Bloodbraid Elf",
+        "Forensic Gadgeteer",
+        "Arasta of the Endless Web",
+        "Goblin Welder",
+        "Chaos Warp",
+        "Three Steps Ahead",
+        "Bloodbraid Challenger",
+        "Exorcise",
+        "Lys Alana Informant",
+        "Emberheart Challenger",
+        "Big Game Hunter",
+        "Blink",
+        "Deadly Cover-Up",
+        "Bala Ged Recovery",
+        "Tibalt's Trickery",
+        "Path to Exile",
+        "Captain Lannery Storm",
+        "Suspend",
+        "Riku of Two Reflections",
+        "Mu Yanling, Wind Rider",
+        "Giant Killer",
+        "The Dawning Archaic",
+        "Roxanne, Starfall Savant",
+        "Chancellor of the Annex",
+        "Agent of Treachery",
+        "Woe Strider",
+        "Warlock Class",
+        "Bloodghast",
+        "Pegasus Guardian",
+        "Troop of Ponies",
+        "Mayael the Anima",
+        "Arcbound Condor",
+        "Abzan Ascendancy",
+        "Aether Gale",
+        "Indomitable Creativity",
+        "Mai and Zuko",
+        "Unholy Heat",
+        "Wheel of Fate",
+        "Hypergenesis",
+        "Azorius Justiciar",
+        "Slickshot Show-Off",
+        "Argothian Wurm",
+        "Spinner of Souls",
+        "Cavalier of Dawn",
+        "Vengeance"
+      ]
+    },
+    {
+      "seat": 3,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 14,
+        "U": 15,
+        "B": 8,
+        "R": 5,
+        "G": 13
+      },
+      "lands": 1,
+      "cards": [
+        "Mystic Confluence",
+        "Caesar, Legion's Emperor",
+        "Bribery",
+        "Kimahri, Valiant Guardian",
+        "Nethroi, Apex of Death",
+        "Jill, Shiva's Dominant",
+        "Toxic Deluge",
+        "Ornithopter of Paradise",
+        "Helpful Hunter",
+        "Lagrella, the Magpie",
+        "Hagra Mauling",
+        "Astrid Peth",
+        "Silent Hallcreeper",
+        "Airbender Ascension",
+        "Kinetic Ooze",
+        "Silverquill Charm",
+        "Swords to Plowshares",
+        "Doomskar Warrior",
+        "Dazzling Sphinx",
+        "Illuna, Apex of Wishes",
+        "Soul Transfer",
+        "Geist-Honored Monk",
+        "Ephemerate",
+        "Bloomvine Regent",
+        "Jeskai Charm",
+        "Bronzebeak Foragers",
+        "Azorius Arrester",
+        "Invasion of Kaladesh",
+        "Godsire",
+        "Dead Man's Chest",
+        "Disciple of the Vault",
+        "Kotis, the Fangkeeper",
+        "Nimble Brigand",
+        "Ponder",
+        "Consider",
+        "Dr. Leonard \"Bones\" McCoy",
+        "Bismuth Mindrender",
+        "Burning-Tree Shaman",
+        "Enduring Vitality",
+        "Skystrike Officer",
+        "Shoreline Looter",
+        "Punishing Punch",
+        "Talisman of Conviction",
+        "Cosmic Cube",
+        "Galestrike"
+      ]
+    },
+    {
+      "seat": 4,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 14,
+        "U": 10,
+        "B": 10,
+        "R": 11,
+        "G": 5
+      },
+      "lands": 2,
+      "cards": [
+        "Kykar, Wind's Fury",
+        "Kaya's Guile",
+        "Elite Spellbinder",
+        "Aang, at the Crossroads",
+        "Kolaghan's Command",
+        "Condemn",
+        "Inspiring Overseer",
+        "Emeritus of Ideation",
+        "Callous Bloodmage",
+        "Torsten, Founder of Benalia",
+        "Lonis, Cryptozoologist",
+        "Witch Enchanter",
+        "Alesha, Who Smiles at Death",
+        "Dragonspark Reactor",
+        "Calibrated Blast",
+        "Orzhov Charm",
+        "Settle the Wreckage",
+        "Death's Oasis",
+        "Aerial Extortionist",
+        "Amareth, the Lustrous",
+        "Venerated Stormsinger",
+        "Arcbound Crusher",
+        "Aurora Phoenix",
+        "Angel of the Dire Hour",
+        "Brass's Tunnel-Grinder",
+        "Thassa's Intervention",
+        "Bloodforged Battle-Axe",
+        "Etherium-Horn Sorcerer",
+        "Leonardo, Worldly Warrior",
+        "World Map",
+        "Thassa, Deep-Dwelling",
+        "Anointed Peacekeeper",
+        "Shifting Shadow",
+        "Demonic Junker",
+        "Glamdring",
+        "Arboreal Grazer",
+        "Sword of Forge and Frontier",
+        "Storm-Kiln Artist",
+        "Mairsil, the Pretender",
+        "Creative Technique",
+        "Think Twice",
+        "Bilbo, Luckwearer",
+        "Bag of Devouring",
+        "Blight Mound",
+        "Myr Convert"
+      ]
+    }
+  ],
+  "seat_plans": [],
+  "most_late_picked": [
+    [
+      "Airbender Ascension",
+      1
+    ],
+    [
+      "Alesha, Who Smiles at Death",
+      1
+    ],
+    [
+      "Aven Interrupter",
+      1
+    ],
+    [
+      "Bag of Devouring",
+      1
+    ],
+    [
+      "Bala Ged Recovery",
+      1
+    ],
+    [
+      "Blessed Sanctuary",
+      1
+    ],
+    [
+      "Blight Mound",
+      1
+    ],
+    [
+      "Bloodghast",
+      1
+    ],
+    [
+      "Calibrated Blast",
+      1
+    ],
+    [
+      "Case of the Gateway Express",
+      1
+    ],
+    [
+      "Cavalier of Dawn",
+      1
+    ],
+    [
+      "Cosmic Cube",
+      1
+    ],
+    [
+      "Dead Man's Chest",
+      1
+    ],
+    [
+      "Deadly Cover-Up",
+      1
+    ],
+    [
+      "Donatello, Gadget Master",
+      1
+    ],
+    [
+      "Dragonspark Reactor",
+      1
+    ],
+    [
+      "Etherium-Horn Sorcerer",
+      1
+    ],
+    [
+      "Galestrike",
+      1
+    ],
+    [
+      "Godsire",
+      1
+    ],
+    [
+      "Gutterbones",
+      1
+    ],
+    [
+      "Invasion of Kaladesh",
+      1
+    ],
+    [
+      "Kinetic Ooze",
+      1
+    ],
+    [
+      "Leonardo, Worldly Warrior",
+      1
+    ],
+    [
+      "Lightning Axe",
+      1
+    ],
+    [
+      "Myr Convert",
+      1
+    ]
+  ],
+  "decks": [
+    {
+      "seat": 1,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 34,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Plains": 2,
+        "Island": 2,
+        "Swamp": 3,
+        "Mountain": 2,
+        "Forest": 2
+      },
+      "source": "ai"
+    },
+    {
+      "seat": 2,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 35,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Plains": 2,
+        "Island": 2,
+        "Swamp": 2,
+        "Mountain": 2,
+        "Forest": 2
+      },
+      "source": "ai"
+    },
+    {
+      "seat": 3,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 35,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Plains": 2,
+        "Island": 2,
+        "Swamp": 2,
+        "Mountain": 2,
+        "Forest": 2
+      },
+      "source": "ai"
+    },
+    {
+      "seat": 4,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 36,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Plains": 2,
+        "Swamp": 2,
+        "Mountain": 2,
+        "Forest": 2
+      },
+      "source": "ai"
+    }
+  ]
+}

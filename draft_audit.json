@@ -1,0 +1,580 @@
+{
+  "state": "draft_state.json",
+  "valid": true,
+  "errors": [],
+  "settings": {
+    "players": 6,
+    "packs": 3,
+    "pack_size": 15,
+    "finished": true
+  },
+  "history_entries": 45,
+  "pass_directions": {
+    "left": 24,
+    "right": 21
+  },
+  "fallback_picks": 0,
+  "seats": [
+    {
+      "seat": 1,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 8,
+        "U": 3,
+        "B": 8,
+        "R": 15,
+        "G": 11
+      },
+      "lands": 0,
+      "cards": [
+        "Charforger",
+        "Disciple of the Vault",
+        "Battle Cry Goblin",
+        "Alesha, Who Smiles at Death",
+        "Arcbound Condor",
+        "Dollmaker's Shop // Porcelain Gallery",
+        "Dauthi Voidwalker",
+        "Bounty Agent",
+        "Ornithopter of Paradise",
+        "Super Combo",
+        "Avenger of the Fallen",
+        "Charming Prince",
+        "Zurzoth, Chaos Rider",
+        "Shardless Agent",
+        "Demonic Ruckus",
+        "Rift Bolt",
+        "Plasma Cascade",
+        "Elektra, Daughter of the Hand",
+        "Bloodforged Battle-Axe",
+        "Megatron, Tyrant",
+        "Railway Brawler",
+        "Cavalier of Night",
+        "Llanowar Elves",
+        "Realm-Cloaked Giant",
+        "Gala Greeters",
+        "Ark of Hunger",
+        "Helpful Hunter",
+        "Aberrant",
+        "Snarl Song",
+        "Illuna, Apex of Wishes",
+        "Blood Artist",
+        "Ecstatic Beauty",
+        "D\u00e1in Ironfoot",
+        "Elvish Mystic",
+        "Long-Range Sensor",
+        "Goldvein Hydra",
+        "Invasion of Kaladesh",
+        "Casey Jones, Vigilante",
+        "Aurora Phoenix",
+        "Elite Spellbinder",
+        "Talisman of Unity",
+        "Leonardo, Worldly Warrior",
+        "Huatli, Poet of Unity",
+        "Fecund Greenshell",
+        "Reg Barclay, Fidgety Fantasist"
+      ]
+    },
+    {
+      "seat": 2,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 13,
+        "U": 26,
+        "B": 5,
+        "R": 5,
+        "G": 6
+      },
+      "lands": 0,
+      "cards": [
+        "Soulherder",
+        "Beluna's Gatekeeper",
+        "Brazen Borrower",
+        "Three Steps Ahead",
+        "Emancipation Angel",
+        "Ponder",
+        "Consider",
+        "Fblthp, Impossibly Lost",
+        "Arcane Denial",
+        "Merieke Ri Berit",
+        "Mercurial Spelldancer",
+        "Cunning Rhetoric",
+        "Glimpse of Freedom",
+        "Aang, at the Crossroads",
+        "Metamorphic Blast",
+        "Restoration Angel",
+        "Aerial Extortionist",
+        "Talisman of Progress",
+        "Aang, Swift Savior",
+        "Consider the Prime Directive",
+        "Azorius Charm",
+        "Talisman of Impulse",
+        "Invasion of Gobakhan",
+        "Cavalier of Dawn",
+        "Dazzling Sphinx",
+        "Invasion of Amonkhet",
+        "Ensign Pavel Chekov",
+        "Ghired, Conclave Exile",
+        "Siphon Insight",
+        "The Mimeoplasm",
+        "Aven Interrupter",
+        "Thundertrap Trainer",
+        "Blessed Sanctuary",
+        "Suspend",
+        "Angel of the Dire Hour",
+        "Mu Yanling, Wind Rider",
+        "Quintorius, Loremaster",
+        "Jalira, Master Polymorphist",
+        "Summon: Brynhildr",
+        "Blink",
+        "Jeskai Charm",
+        "Outcaster Trailblazer",
+        "Punishing Punch",
+        "Make Your Own Luck",
+        "Riku of Two Reflections"
+      ]
+    },
+    {
+      "seat": 3,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 2,
+        "U": 7,
+        "B": 21,
+        "R": 14,
+        "G": 7
+      },
+      "lands": 0,
+      "cards": [
+        "Toxic Deluge",
+        "Kolaghan's Command",
+        "Warren Soultrader",
+        "Myr Convert",
+        "Dragonspark Reactor",
+        "Sword of Fire and Ice",
+        "Anoint with Affliction",
+        "Gonti, Lord of Luxury",
+        "Glamdring",
+        "Cult of Skaro",
+        "Black Cat, Cunning Thief",
+        "Pompous Battlemage",
+        "Vraska, the Silencer",
+        "Tsagan, Raider Warlord",
+        "Lilah, Undefeated Slickshot",
+        "Arcbound Slith",
+        "Feed the Swarm",
+        "Demonic Junker",
+        "Troop of Ponies",
+        "Cauldron of Essence",
+        "Binding the Old Gods",
+        "Viridian Emissary",
+        "Cruelclaw's Heist",
+        "Talisman of Conviction",
+        "Brigid, Clachan's Heart",
+        "Cool but Rude",
+        "Burning-Tree Shaman",
+        "Inevitable Betrayal",
+        "Garruk's Harbinger",
+        "Namor, Atlantean King",
+        "Pactdoll Terror",
+        "Oni-Cult Anvil",
+        "Woe Strider",
+        "Marionette Apprentice",
+        "Dread Return",
+        "Flamewar, Brash Veteran",
+        "The Dawning Archaic",
+        "Fiery Confluence",
+        "Lukka, Coppercoat Outcast",
+        "Blight Mound",
+        "Capricious Hellraiser",
+        "Ashad, the Lone Cyberman",
+        "Ghostly Pilferer",
+        "Draconautics Engineer",
+        "Unexpected Results"
+      ]
+    },
+    {
+      "seat": 4,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 17,
+        "U": 6,
+        "B": 3,
+        "R": 8,
+        "G": 18
+      },
+      "lands": 1,
+      "cards": [
+        "Search for Tomorrow",
+        "Elvish Visionary",
+        "Fountainport Bell",
+        "Lys Alana Informant",
+        "Cosmic Cube",
+        "Ephemerate",
+        "Vengeance",
+        "Samwise Gamgee",
+        "Dreadhorde Butcher",
+        "Settle the Wreckage",
+        "Chiss-Goria, Forge Tyrant",
+        "Blessed Ghoul",
+        "Orzhov Charm",
+        "Aether Gale",
+        "Countryside Crusher",
+        "Doomskar Warrior",
+        "Birds of Paradise",
+        "Case of the Gateway Express",
+        "Devouring Tendrils",
+        "Guide of Souls",
+        "Bala Ged Recovery",
+        "Loxodon Hierarch",
+        "Primal Druid",
+        "Freestrider Lookout",
+        "Bloodbraid Elf",
+        "Magmablood Archaic",
+        "Kykar, Zephyr Awakener",
+        "Talisman of Hierarchy",
+        "Leitmotif Composer",
+        "Indomitable Creativity",
+        "Voice of Resurgence",
+        "Drizzt Do'Urden",
+        "Bloomvine Regent",
+        "Lagrella, the Magpie",
+        "Wildgrowth Archaic",
+        "Mycosynth Wellspring",
+        "Compel Brutality",
+        "Airbender's Reversal",
+        "Arboreal Grazer",
+        "Sunfall",
+        "Chancellor of the Annex",
+        "Skystrike Officer",
+        "Aurelia, the Law Above",
+        "Deep-Sea Kraken",
+        "Glimpse of Tomorrow"
+      ]
+    },
+    {
+      "seat": 5,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 9,
+        "U": 16,
+        "B": 6,
+        "R": 4,
+        "G": 8
+      },
+      "lands": 0,
+      "cards": [
+        "Thassa, Deep-Dwelling",
+        "Azure Beastbinder",
+        "Fishing Gear",
+        "Shoreline Looter",
+        "Sword of Body and Mind",
+        "Donatello, Gadget Master",
+        "Sublime Epiphany",
+        "Thassa's Intervention",
+        "Polymorph",
+        "Shifting Shadow",
+        "Contest of Claws",
+        "Gonti, Night Minister",
+        "Roon of the Hidden Realm",
+        "Calibrated Blast",
+        "Felothar, Dawn of the Abzan",
+        "Aether Channeler",
+        "Reconnaissance Partition",
+        "Solemn Simulacrum",
+        "Silent Hallcreeper",
+        "Swords to Plowshares",
+        "Wandering Archaic",
+        "Pongify",
+        "Arcbound Crusher",
+        "Bilbo, Luckwearer",
+        "Nimble Brigand",
+        "Squirrel Sanctuary",
+        "Dream Fracture",
+        "Enduring Vitality",
+        "Dead Man's Chest",
+        "Hinata, Dawn-Crowned",
+        "Thragtusk",
+        "Sword of Forge and Frontier",
+        "Commit // Memory",
+        "Talisman of Dominance",
+        "Carrionette",
+        "Start // Finish",
+        "Battle Menu",
+        "Moonsilver Key",
+        "Guardian of Faith",
+        "Talisman of Indulgence",
+        "Crashing Footfalls",
+        "Court of Locthwain",
+        "Clifftop Lookout",
+        "Lorehold Archivist",
+        "Boros Fury-Shield"
+      ]
+    },
+    {
+      "seat": 6,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 3,
+        "U": 12,
+        "B": 16,
+        "R": 11,
+        "G": 13
+      },
+      "lands": 2,
+      "cards": [
+        "Zulaport Cutthroat",
+        "Hagra Mauling",
+        "Crabomination",
+        "Wayfarer's Bauble",
+        "Talisman of Creativity",
+        "Brass's Tunnel-Grinder",
+        "Repulse",
+        "Lightning Bolt",
+        "Donatello, Way with Machines",
+        "Missy",
+        "Curate",
+        "Guff Rewrites History",
+        "Bloodbraid Challenger",
+        "Wrath of God",
+        "Affectionate Indrik",
+        "Biotransference",
+        "Automated Warfare System",
+        "Forensic Gadgeteer",
+        "Animate Dead",
+        "Forsaken Miner",
+        "Withering Torment",
+        "Roxanne, Starfall Savant",
+        "Bismuth Mindrender",
+        "Gr\u00edma, Saruman's Footman",
+        "Etali, Primal Conqueror",
+        "Sm\u00e9agol, Helpful Guide",
+        "Assert Perfection",
+        "Disa the Restless",
+        "Villainous Wealth",
+        "Spell Queller",
+        "Talisman of Curiosity",
+        "Goblin Welder",
+        "Mairsil, the Pretender",
+        "Lost Jitte",
+        "Etherium-Horn Sorcerer",
+        "Essenceknit Scholar",
+        "Rampant Growth",
+        "Academy Instructor",
+        "Emeritus of Ideation",
+        "Anguished Unmaking",
+        "Mist-Cloaked Herald",
+        "Indoraptor, the Perfect Hybrid",
+        "U.S.S. Discovery, at Black Alert",
+        "Summoning Trap",
+        "Scion of Calamity"
+      ]
+    }
+  ],
+  "seat_plans": [
+    {
+      "colors": [],
+      "archetype_candidates": [],
+      "core_synergies": [],
+      "curve_needs": [
+        "lands",
+        "early plays",
+        "interaction",
+        "finishers"
+      ],
+      "priorities": [],
+      "avoid": [],
+      "confidence": 0.0,
+      "last_rationale": "Reg Barclay's artifact-copy tokens can feed the black-red sacrifice engines, though the blue-red cost is difficult to support."
+    },
+    {
+      "colors": [],
+      "archetype_candidates": [],
+      "core_synergies": [],
+      "curve_needs": [
+        "lands",
+        "early plays",
+        "interaction",
+        "finishers"
+      ],
+      "priorities": [],
+      "avoid": [],
+      "confidence": 0.0,
+      "last_rationale": "Riku's creature-copy mode compounds Soulherder's ETB value, though its three-color cost is a substantial strain."
+    },
+    {
+      "colors": [],
+      "archetype_candidates": [],
+      "core_synergies": [],
+      "curve_needs": [
+        "lands",
+        "early plays",
+        "interaction",
+        "finishers"
+      ],
+      "priorities": [],
+      "avoid": [],
+      "confidence": 0.0,
+      "last_rationale": "Unexpected Results is a speculative payoff with artifact permanents and Myr Convert fixing, though it stretches the black-red core."
+    },
+    {
+      "colors": [],
+      "archetype_candidates": [],
+      "core_synergies": [],
+      "curve_needs": [
+        "lands",
+        "early plays",
+        "interaction",
+        "finishers"
+      ],
+      "priorities": [],
+      "avoid": [],
+      "confidence": 0.0,
+      "last_rationale": "Glimpse can convert the permanent-heavy ramp pool into a burst board, but double-red suspend strains its green-white mana."
+    },
+    {
+      "colors": [],
+      "archetype_candidates": [],
+      "core_synergies": [],
+      "curve_needs": [
+        "lands",
+        "early plays",
+        "interaction",
+        "finishers"
+      ],
+      "priorities": [],
+      "avoid": [],
+      "confidence": 0.0,
+      "last_rationale": "This is castable white interaction for a blue-white value deck, with red damage merely a bonus."
+    },
+    {
+      "colors": [],
+      "archetype_candidates": [],
+      "core_synergies": [],
+      "curve_needs": [
+        "lands",
+        "early plays",
+        "interaction",
+        "finishers"
+      ],
+      "priorities": [],
+      "avoid": [],
+      "confidence": 0.0,
+      "last_rationale": "Scion is an on-color top-end threat for the green fixing package, adding a large attacker and artifact-enchantment pressure."
+    }
+  ],
+  "most_late_picked": [
+    [
+      "Aang, at the Crossroads",
+      1
+    ],
+    [
+      "Aberrant",
+      1
+    ],
+    [
+      "Aether Gale",
+      1
+    ],
+    [
+      "Affectionate Indrik",
+      1
+    ],
+    [
+      "Aurelia, the Law Above",
+      1
+    ],
+    [
+      "Bloodbraid Challenger",
+      1
+    ],
+    [
+      "Boros Fury-Shield",
+      1
+    ],
+    [
+      "Calibrated Blast",
+      1
+    ],
+    [
+      "Clifftop Lookout",
+      1
+    ],
+    [
+      "Countryside Crusher",
+      1
+    ],
+    [
+      "Dead Man's Chest",
+      1
+    ],
+    [
+      "Deep-Sea Kraken",
+      1
+    ],
+    [
+      "Demonic Ruckus",
+      1
+    ],
+    [
+      "Disa the Restless",
+      1
+    ],
+    [
+      "Draconautics Engineer",
+      1
+    ],
+    [
+      "Enduring Vitality",
+      1
+    ],
+    [
+      "Fecund Greenshell",
+      1
+    ],
+    [
+      "Felothar, Dawn of the Abzan",
+      1
+    ],
+    [
+      "Garruk's Harbinger",
+      1
+    ],
+    [
+      "Ghired, Conclave Exile",
+      1
+    ],
+    [
+      "Ghostly Pilferer",
+      1
+    ],
+    [
+      "Glimpse of Freedom",
+      1
+    ],
+    [
+      "Glimpse of Tomorrow",
+      1
+    ],
+    [
+      "Hinata, Dawn-Crowned",
+      1
+    ],
+    [
+      "Huatli, Poet of Unity",
+      1
+    ]
+  ],
+  "decks": []
+}

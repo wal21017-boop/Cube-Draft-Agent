@@ -1,0 +1,2 @@
+# Cube Draft Lab intentionally uses only the Python standard library.
+# Optional LangSmith tracing: py -m pip install langsmith

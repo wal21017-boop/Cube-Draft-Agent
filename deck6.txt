@@ -1,0 +1,58 @@
+// Cube Draft Lab - Seat 6
+// Mainboard
+1 Donatello, Way with Machines
+1 Villainous Wealth
+1 Withering Torment
+1 Repulse
+1 Essenceknit Scholar
+1 Forensic Gadgeteer
+1 Sméagol, Helpful Guide
+1 Automated Warfare System
+1 Talisman of Curiosity
+1 Zulaport Cutthroat
+1 Curate
+1 Rampant Growth
+1 Animate Dead
+1 Talisman of Creativity
+1 Assert Perfection
+1 Bismuth Mindrender
+1 Gríma, Saruman's Footman
+1 Biotransference
+1 Mist-Cloaked Herald
+1 Lost Jitte
+1 Forsaken Miner
+1 Etali, Primal Conqueror
+1 Affectionate Indrik
+1 Brass's Tunnel-Grinder
+1 Hagra Mauling
+1 Zagoth Triome
+1 Watery Grave
+1 Breeding Pool
+1 Polluted Delta
+1 Misty Rainforest
+1 Undercity Sewers
+3 Forest
+3 Swamp
+3 Island
+
+// Sideboard
+1 Crabomination
+1 Wayfarer's Bauble
+1 Lightning Bolt
+1 Missy
+1 Guff Rewrites History
+1 Bloodbraid Challenger
+1 Wrath of God
+1 Roxanne, Starfall Savant
+1 Disa the Restless
+1 Spell Queller
+1 Goblin Welder
+1 Mairsil, the Pretender
+1 Etherium-Horn Sorcerer
+1 Academy Instructor
+1 Emeritus of Ideation
+1 Anguished Unmaking
+1 Indoraptor, the Perfect Hybrid
+1 U.S.S. Discovery, at Black Alert
+1 Summoning Trap
+1 Scion of Calamity

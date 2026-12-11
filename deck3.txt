@@ -1,0 +1,58 @@
+// Cube Draft Lab - Seat 3
+// Mainboard
+1 Burning-Tree Shaman
+1 Toxic Deluge
+1 Blight Mound
+1 Kolaghan's Command
+1 Flamewar, Brash Veteran
+1 Garruk's Harbinger
+1 Cauldron of Essence
+1 Warren Soultrader
+1 Woe Strider
+1 Vraska, the Silencer
+1 Sword of Fire and Ice
+1 Brigid, Clachan's Heart
+1 Cool but Rude
+1 Draconautics Engineer
+1 Anoint with Affliction
+1 Talisman of Conviction
+1 Feed the Swarm
+1 Troop of Ponies
+1 Arcbound Slith
+1 Marionette Apprentice
+1 Dragonspark Reactor
+1 The Dawning Archaic
+1 Demonic Junker
+1 Ziatora's Proving Ground
+1 Blood Crypt
+1 Stomping Ground
+1 Bloodstained Mire
+1 Wooded Foothills
+1 Raucous Theater
+4 Swamp
+4 Mountain
+3 Forest
+
+// Sideboard
+1 Myr Convert
+1 Gonti, Lord of Luxury
+1 Glamdring
+1 Cult of Skaro
+1 Black Cat, Cunning Thief
+1 Pompous Battlemage
+1 Tsagan, Raider Warlord
+1 Lilah, Undefeated Slickshot
+1 Binding the Old Gods
+1 Viridian Emissary
+1 Cruelclaw's Heist
+1 Inevitable Betrayal
+1 Namor, Atlantean King
+1 Pactdoll Terror
+1 Oni-Cult Anvil
+1 Dread Return
+1 Fiery Confluence
+1 Lukka, Coppercoat Outcast
+1 Capricious Hellraiser
+1 Ashad, the Lone Cyberman
+1 Ghostly Pilferer
+1 Unexpected Results

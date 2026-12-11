@@ -1,0 +1,3374 @@
+{
+  "settings": {
+    "players": 8,
+    "packs": 3,
+    "pack_size": 15
+  },
+  "decks": [
+    {
+      "player": 1,
+      "mainboard": [
+        {
+          "name": "Invasion of Amonkhet",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BU",
+          "type_line": "Battle - Siege",
+          "oracle_text": "",
+          "set_code": "mom"
+        },
+        {
+          "name": "Namor, Atlantean King",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "UW",
+          "type_line": "Legendary Creature - Mutant Merfolk Noble",
+          "oracle_text": "",
+          "set_code": "msc"
+        },
+        {
+          "name": "Death's Oasis",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BGW",
+          "type_line": "Enchantment",
+          "oracle_text": "",
+          "set_code": "iko"
+        },
+        {
+          "name": "Brass's Tunnel-Grinder",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Legendary Artifact",
+          "oracle_text": "",
+          "set_code": "lci"
+        },
+        {
+          "name": "Aang, Swift Savior",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "UW",
+          "type_line": "Legendary Creature - Human Avatar Ally",
+          "oracle_text": "",
+          "set_code": "tla"
+        },
+        {
+          "name": "Perplex",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BU",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "rav"
+        },
+        {
+          "name": "Woe Strider",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Creature - Horror",
+          "oracle_text": "",
+          "set_code": "thb"
+        },
+        {
+          "name": "Callous Bloodmage",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Creature - Vampire Warlock",
+          "oracle_text": "",
+          "set_code": "stx"
+        },
+        {
+          "name": "Arcbound Slith",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact Creature - Slith",
+          "oracle_text": "",
+          "set_code": "dst"
+        },
+        {
+          "name": "Fblthp, Impossibly Lost",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Legendary Creature - Homunculus",
+          "oracle_text": "",
+          "set_code": "fra"
+        },
+        {
+          "name": "Dream-Thief's Bandana",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact - Equipment",
+          "oracle_text": "",
+          "set_code": "otc"
+        },
+        {
+          "name": "Golbez, Crystal Collector",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "BU",
+          "type_line": "Legendary Creature - Human Wizard",
+          "oracle_text": "",
+          "set_code": "fin"
+        },
+        {
+          "name": "Ennis, Debate Moderator",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Legendary Creature - Human Cleric",
+          "oracle_text": "",
+          "set_code": "sos"
+        },
+        {
+          "name": "Cruelclaw's Heist",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "blb"
+        },
+        {
+          "name": "Airbender Ascension",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Enchantment",
+          "oracle_text": "",
+          "set_code": "tla"
+        },
+        {
+          "name": "Ghostly Pilferer",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Creature - Spirit Rogue",
+          "oracle_text": "",
+          "set_code": "m21"
+        },
+        {
+          "name": "Valorous Stance",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "vow"
+        },
+        {
+          "name": "Orzhov Charm",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "BW",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "gtc"
+        },
+        {
+          "name": "Talisman of Impulse",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "mrd"
+        },
+        {
+          "name": "Dead Man's Chest",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Enchantment - Aura",
+          "oracle_text": "",
+          "set_code": "rix"
+        },
+        {
+          "name": "Dimensional Exile",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Enchantment - Aura",
+          "oracle_text": "",
+          "set_code": "tmt"
+        },
+        {
+          "name": "Kotis, the Fangkeeper",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BGU",
+          "type_line": "Legendary Creature - Zombie Warrior",
+          "oracle_text": "",
+          "set_code": "tdm"
+        },
+        {
+          "name": "Binding the Old Gods",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BG",
+          "type_line": "Enchantment - Saga",
+          "oracle_text": "",
+          "set_code": "khm"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Kykar, Zephyr Awakener",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "UW",
+          "type_line": "Legendary Creature - Bird Wizard",
+          "oracle_text": "",
+          "set_code": "fdn"
+        },
+        {
+          "name": "Black Cat, Cunning Thief",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "B",
+          "type_line": "Legendary Creature - Human Rogue Villain",
+          "oracle_text": "",
+          "set_code": "spm"
+        },
+        {
+          "name": "Emeritus of Ideation",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "U",
+          "type_line": "Creature - Human Wizard",
+          "oracle_text": "",
+          "set_code": "sos"
+        },
+        {
+          "name": "Aerial Extortionist",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "W",
+          "type_line": "Creature - Bird Soldier",
+          "oracle_text": "",
+          "set_code": "mkc"
+        },
+        {
+          "name": "Polymorph",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "U",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "m10"
+        },
+        {
+          "name": "Aclazotz, Deepest Betrayal",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "B",
+          "type_line": "Legendary Creature - Bat God",
+          "oracle_text": "",
+          "set_code": "lci"
+        },
+        {
+          "name": "Beluna's Gatekeeper",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "U",
+          "type_line": "Creature - Giant Soldier",
+          "oracle_text": "",
+          "set_code": "woe"
+        },
+        {
+          "name": "Crystal Dragon",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "W",
+          "type_line": "Creature - Dragon",
+          "oracle_text": "",
+          "set_code": "clb"
+        },
+        {
+          "name": "Disciple of the Vault",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "B",
+          "type_line": "Creature - Human Cleric",
+          "oracle_text": "",
+          "set_code": "mrd"
+        },
+        {
+          "name": "Inevitable Betrayal",
+          "mana_cost": "",
+          "cmc": 0.0,
+          "colors": "U",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "mh2"
+        },
+        {
+          "name": "Fountainport Bell",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "blb"
+        },
+        {
+          "name": "Hinata, Dawn-Crowned",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "RUW",
+          "type_line": "Legendary Creature - Kirin Spirit",
+          "oracle_text": "",
+          "set_code": "neo"
+        },
+        {
+          "name": "Realm-Cloaked Giant",
+          "mana_cost": "",
+          "cmc": 7.0,
+          "colors": "W",
+          "type_line": "Creature - Giant",
+          "oracle_text": "",
+          "set_code": "eld"
+        },
+        {
+          "name": "Blessed Sanctuary",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "W",
+          "type_line": "Enchantment",
+          "oracle_text": "",
+          "set_code": "j22"
+        },
+        {
+          "name": "Cavalier of Dawn",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "W",
+          "type_line": "Creature - Elemental Knight",
+          "oracle_text": "",
+          "set_code": "m20"
+        },
+        {
+          "name": "Sunfall",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "W",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "mom"
+        },
+        {
+          "name": "Smuggler's Surprise",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "G",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Obscura Interceptor",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BUW",
+          "type_line": "Creature - Octopus Wizard",
+          "oracle_text": "",
+          "set_code": "snc"
+        },
+        {
+          "name": "Vengeance",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "W",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "7ed"
+        },
+        {
+          "name": "Venerated Stormsinger",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "B",
+          "type_line": "Creature - Orc Cleric",
+          "oracle_text": "",
+          "set_code": "tdm"
+        },
+        {
+          "name": "Condemn",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "W",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "m11"
+        },
+        {
+          "name": "Opt",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "m21"
+        }
+      ]
+    },
+    {
+      "player": 2,
+      "mainboard": [
+        {
+          "name": "Blur",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "clb"
+        },
+        {
+          "name": "Indomitable Creativity",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "aer"
+        },
+        {
+          "name": "Charforger",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BR",
+          "type_line": "Creature - Phyrexian Beast",
+          "oracle_text": "",
+          "set_code": "one"
+        },
+        {
+          "name": "Esper Charm",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BUW",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "ala"
+        },
+        {
+          "name": "Sword of Light and Shadow",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "",
+          "type_line": "Artifact - Equipment",
+          "oracle_text": "",
+          "set_code": "dst"
+        },
+        {
+          "name": "Academy Instructor",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Creature - Bolian Officer",
+          "oracle_text": "",
+          "set_code": "trk"
+        },
+        {
+          "name": "Sword of Hearth and Home",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "",
+          "type_line": "Artifact - Equipment",
+          "oracle_text": "",
+          "set_code": "mh2"
+        },
+        {
+          "name": "Chaos Warp",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "fdc"
+        },
+        {
+          "name": "Zurzoth, Chaos Rider",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Legendary Creature - Devil",
+          "oracle_text": "",
+          "set_code": "ncc"
+        },
+        {
+          "name": "Sword of Fire and Ice",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "",
+          "type_line": "Artifact - Equipment",
+          "oracle_text": "",
+          "set_code": "dst"
+        },
+        {
+          "name": "Shifting Shadow",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Enchantment - Aura",
+          "oracle_text": "",
+          "set_code": "nec"
+        },
+        {
+          "name": "Repulse",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "inv"
+        },
+        {
+          "name": "Withering Torment",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "dsk"
+        },
+        {
+          "name": "Eddie Brock",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Legendary Creature - Human Hero Villain",
+          "oracle_text": "",
+          "set_code": "spm"
+        },
+        {
+          "name": "Songcrafter Mage",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "GRU",
+          "type_line": "Creature - Human Bard",
+          "oracle_text": "",
+          "set_code": "tdm"
+        },
+        {
+          "name": "Automated Warfare System",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Artifact Creature - Construct",
+          "oracle_text": "",
+          "set_code": "trk"
+        },
+        {
+          "name": "Talisman of Dominance",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "mrd"
+        },
+        {
+          "name": "Third Path Iconoclast",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "RU",
+          "type_line": "Creature - Human Monk",
+          "oracle_text": "",
+          "set_code": "bro"
+        },
+        {
+          "name": "Zulaport Cutthroat",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Creature - Human Rogue Ally",
+          "oracle_text": "",
+          "set_code": "bfz"
+        },
+        {
+          "name": "Oni-Cult Anvil",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "BR",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "neo"
+        },
+        {
+          "name": "Invasion of Kaladesh",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "RU",
+          "type_line": "Battle - Siege",
+          "oracle_text": "",
+          "set_code": "mom"
+        },
+        {
+          "name": "Animate Dead",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Enchantment - Aura",
+          "oracle_text": "",
+          "set_code": "mkc"
+        },
+        {
+          "name": "Troop of Ponies",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Creature - Horse",
+          "oracle_text": "",
+          "set_code": "hob"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Rashmi and Ragavan",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "GRU",
+          "type_line": "Legendary Creature - Elf Monkey",
+          "oracle_text": "",
+          "set_code": "moc"
+        },
+        {
+          "name": "Mystic Confluence",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "cmm"
+        },
+        {
+          "name": "Blightwing Bandit",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "B",
+          "type_line": "Creature - Faerie Rogue",
+          "oracle_text": "",
+          "set_code": "woc"
+        },
+        {
+          "name": "Lightning Strike",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "R",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "msh"
+        },
+        {
+          "name": "Fiery Confluence",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "R",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "tle"
+        },
+        {
+          "name": "Talisman of Resilience",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "dsc"
+        },
+        {
+          "name": "Siphon Insight",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "BU",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "mid"
+        },
+        {
+          "name": "Cavalier of Night",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "B",
+          "type_line": "Creature - Elemental Knight",
+          "oracle_text": "",
+          "set_code": "m20"
+        },
+        {
+          "name": "Jalira, Master Polymorphist",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "U",
+          "type_line": "Legendary Creature - Human Wizard",
+          "oracle_text": "",
+          "set_code": "m15"
+        },
+        {
+          "name": "Arcbound Crusher",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "",
+          "type_line": "Artifact Creature - Juggernaut",
+          "oracle_text": "",
+          "set_code": "dst"
+        },
+        {
+          "name": "Lukka, Coppercoat Outcast",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "R",
+          "type_line": "Legendary Planeswalker - Lukka",
+          "oracle_text": "",
+          "set_code": "iko"
+        },
+        {
+          "name": "Ensign Pavel Chekov",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "U",
+          "type_line": "Legendary Creature - Human Pilot",
+          "oracle_text": "",
+          "set_code": "trk"
+        },
+        {
+          "name": "Demonic Junker",
+          "mana_cost": "",
+          "cmc": 7.0,
+          "colors": "B",
+          "type_line": "Artifact - Vehicle",
+          "oracle_text": "",
+          "set_code": "dft"
+        },
+        {
+          "name": "Beza, the Bounding Spring",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "W",
+          "type_line": "Legendary Creature - Elemental Elk",
+          "oracle_text": "",
+          "set_code": "blb"
+        },
+        {
+          "name": "Gonti, Canny Acquisitor",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "BGU",
+          "type_line": "Legendary Creature - Aetherborn Rogue",
+          "oracle_text": "",
+          "set_code": "otc"
+        },
+        {
+          "name": "Chaos Defiler",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "BR",
+          "type_line": "Artifact Creature - Demon Construct",
+          "oracle_text": "",
+          "set_code": "40k"
+        },
+        {
+          "name": "Outrageous Robbery",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "mkm"
+        },
+        {
+          "name": "Balor",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "R",
+          "type_line": "Creature - Demon",
+          "oracle_text": "",
+          "set_code": "clb"
+        },
+        {
+          "name": "Silent Hallcreeper",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Enchantment Creature - Horror",
+          "oracle_text": "",
+          "set_code": "dsk"
+        },
+        {
+          "name": "Glimpse of Freedom",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "thb"
+        },
+        {
+          "name": "Repeal",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "gpt"
+        },
+        {
+          "name": "Deep-Sea Kraken",
+          "mana_cost": "",
+          "cmc": 10.0,
+          "colors": "U",
+          "type_line": "Creature - Kraken",
+          "oracle_text": "",
+          "set_code": "tsp"
+        }
+      ]
+    },
+    {
+      "player": 3,
+      "mainboard": [
+        {
+          "name": "Sword of Feast and Famine",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "",
+          "type_line": "Artifact - Equipment",
+          "oracle_text": "",
+          "set_code": "mbs"
+        },
+        {
+          "name": "Clifftop Lookout",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "G",
+          "type_line": "Creature - Frog Scout",
+          "oracle_text": "",
+          "set_code": "blb"
+        },
+        {
+          "name": "Outcaster Trailblazer",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "G",
+          "type_line": "Creature - Human Druid",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Avenger of the Fallen",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Creature - Human Warrior",
+          "oracle_text": "",
+          "set_code": "tdm"
+        },
+        {
+          "name": "Felothar, Dawn of the Abzan",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BGW",
+          "type_line": "Legendary Creature - Human Warrior",
+          "oracle_text": "",
+          "set_code": "tdm"
+        },
+        {
+          "name": "Countryside Crusher",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Creature - Giant Warrior",
+          "oracle_text": "",
+          "set_code": "mor"
+        },
+        {
+          "name": "Garruk's Harbinger",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "G",
+          "type_line": "Creature - Beast",
+          "oracle_text": "",
+          "set_code": "m21"
+        },
+        {
+          "name": "Enraged Flamecaster",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Creature - Elemental Sorcerer",
+          "oracle_text": "",
+          "set_code": "ecl"
+        },
+        {
+          "name": "Big Game Hunter",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Creature - Human Rebel Assassin",
+          "oracle_text": "",
+          "set_code": "plc"
+        },
+        {
+          "name": "Mayael the Anima",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "GRW",
+          "type_line": "Legendary Creature - Elf Shaman",
+          "oracle_text": "",
+          "set_code": "ala"
+        },
+        {
+          "name": "Sm\u00e9agol, Helpful Guide",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BG",
+          "type_line": "Legendary Creature - Halfling Horror",
+          "oracle_text": "",
+          "set_code": "ltr"
+        },
+        {
+          "name": "Alesha, Who Smiles at Death",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Legendary Creature - Human Warrior",
+          "oracle_text": "",
+          "set_code": "frf"
+        },
+        {
+          "name": "Realmbreaker, the Invasion Tree",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "",
+          "type_line": "Legendary Artifact",
+          "oracle_text": "",
+          "set_code": "mom"
+        },
+        {
+          "name": "Glamdring",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Legendary Artifact - Equipment",
+          "oracle_text": "",
+          "set_code": "ltr"
+        },
+        {
+          "name": "Battle Cry Goblin",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "R",
+          "type_line": "Creature - Goblin",
+          "oracle_text": "",
+          "set_code": "afr"
+        },
+        {
+          "name": "Sidisi, Regent of the Mire",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Legendary Creature - Zombie Snake Warlock",
+          "oracle_text": "",
+          "set_code": "tdm"
+        },
+        {
+          "name": "Tibalt's Trickery",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "R",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "khm"
+        },
+        {
+          "name": "Dragonspark Reactor",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "R",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "neo"
+        },
+        {
+          "name": "Contest of Claws",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "lcc"
+        },
+        {
+          "name": "Lys Alana Informant",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Creature - Elf Scout",
+          "oracle_text": "",
+          "set_code": "ecl"
+        },
+        {
+          "name": "Elektra, Daughter of the Hand",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "B",
+          "type_line": "Legendary Creature - Human Ninja Villain",
+          "oracle_text": "",
+          "set_code": "msh"
+        },
+        {
+          "name": "Mairsil, the Pretender",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BRU",
+          "type_line": "Legendary Creature - Human Wizard",
+          "oracle_text": "",
+          "set_code": "c17"
+        },
+        {
+          "name": "Mai and Zuko",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BRU",
+          "type_line": "Legendary Creature - Human Noble Ally",
+          "oracle_text": "",
+          "set_code": "tle"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Gonti, Lord of Luxury",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "B",
+          "type_line": "Legendary Creature - Aetherborn Rogue",
+          "oracle_text": "",
+          "set_code": "kld"
+        },
+        {
+          "name": "Illuna, Apex of Wishes",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "GRU",
+          "type_line": "Legendary Creature - Beast Elemental Dinosaur",
+          "oracle_text": "",
+          "set_code": "iko"
+        },
+        {
+          "name": "Stingerback Terror",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "R",
+          "type_line": "Creature - Scorpion Dragon",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Wheel of Fate",
+          "mana_cost": "",
+          "cmc": 0.0,
+          "colors": "R",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "tsp"
+        },
+        {
+          "name": "Pompous Battlemage",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "R",
+          "type_line": "Creature - Goblin Sorcerer",
+          "oracle_text": "",
+          "set_code": "fra"
+        },
+        {
+          "name": "Hagra Mauling",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "B",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "znr"
+        },
+        {
+          "name": "Goblin Guide",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "R",
+          "type_line": "Creature - Goblin Scout",
+          "oracle_text": "",
+          "set_code": "zen"
+        },
+        {
+          "name": "Goldvein Hydra",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "G",
+          "type_line": "Creature - Hydra",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Birds of Paradise",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "G",
+          "type_line": "Creature - Bird",
+          "oracle_text": "",
+          "set_code": "m12"
+        },
+        {
+          "name": "Riku of Two Reflections",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "GRU",
+          "type_line": "Legendary Creature - Human Wizard",
+          "oracle_text": "",
+          "set_code": "2xm"
+        },
+        {
+          "name": "Gr\u00edma, Saruman's Footman",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BU",
+          "type_line": "Legendary Creature - Human Advisor",
+          "oracle_text": "",
+          "set_code": "ltc"
+        },
+        {
+          "name": "Wildgrowth Archaic",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "G",
+          "type_line": "Creature - Avatar",
+          "oracle_text": "",
+          "set_code": "sos"
+        },
+        {
+          "name": "Summoning Trap",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "G",
+          "type_line": "Instant - Trap",
+          "oracle_text": "",
+          "set_code": "zen"
+        },
+        {
+          "name": "Bronzebeak Foragers",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "W",
+          "type_line": "Creature - Dinosaur",
+          "oracle_text": "",
+          "set_code": "lcc"
+        },
+        {
+          "name": "Aurora Phoenix",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "R",
+          "type_line": "Creature - Phoenix",
+          "oracle_text": "",
+          "set_code": "clb"
+        },
+        {
+          "name": "Forsaken Miner",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "B",
+          "type_line": "Creature - Skeleton Rogue",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Doomskar Warrior",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "G",
+          "type_line": "Creature - Human Warrior",
+          "oracle_text": "",
+          "set_code": "mom"
+        },
+        {
+          "name": "Roxanne, Starfall Savant",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "GR",
+          "type_line": "Legendary Creature - Cat Druid",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Fangkeeper's Familiar",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BGU",
+          "type_line": "Creature - Snake",
+          "oracle_text": "",
+          "set_code": "tdm"
+        },
+        {
+          "name": "Ashnod, Flesh Mechanist",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "B",
+          "type_line": "Legendary Creature - Human Artificer",
+          "oracle_text": "",
+          "set_code": "bro"
+        },
+        {
+          "name": "Exuberant Fuseling",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "R",
+          "type_line": "Creature - Phyrexian Goblin Warrior",
+          "oracle_text": "",
+          "set_code": "one"
+        },
+        {
+          "name": "Arboreal Grazer",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "G",
+          "type_line": "Creature - Sloth Beast",
+          "oracle_text": "",
+          "set_code": "war"
+        }
+      ]
+    },
+    {
+      "player": 4,
+      "mainboard": [
+        {
+          "name": "Donatello, Gadget Master",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "U",
+          "type_line": "Legendary Creature - Mutant Ninja Turtle",
+          "oracle_text": "",
+          "set_code": "tmt"
+        },
+        {
+          "name": "Jeskai Charm",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "RUW",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "ktk"
+        },
+        {
+          "name": "Dream Fracture",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "eve"
+        },
+        {
+          "name": "Ecstatic Beauty",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "who"
+        },
+        {
+          "name": "Lilah, Undefeated Slickshot",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "RU",
+          "type_line": "Legendary Creature - Human Rogue",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Consider the Prime Directive",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "trk"
+        },
+        {
+          "name": "Soul Transfer",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "neo"
+        },
+        {
+          "name": "Galestrike",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "akh"
+        },
+        {
+          "name": "Exorcise",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "dsk"
+        },
+        {
+          "name": "Bilbo, Luckwearer",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Legendary Creature - Halfling Rogue",
+          "oracle_text": "",
+          "set_code": "hob"
+        },
+        {
+          "name": "Think Twice",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "isd"
+        },
+        {
+          "name": "Airbender's Reversal",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Instant - Lesson",
+          "oracle_text": "",
+          "set_code": "tla"
+        },
+        {
+          "name": "Thundertrap Trainer",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Creature - Otter Wizard",
+          "oracle_text": "",
+          "set_code": "blb"
+        },
+        {
+          "name": "Super Combo",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "tmc"
+        },
+        {
+          "name": "Azorius Charm",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "UW",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "rtr"
+        },
+        {
+          "name": "Azure Beastbinder",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Creature - Rat Rogue",
+          "oracle_text": "",
+          "set_code": "blb"
+        },
+        {
+          "name": "Curate",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "bro"
+        },
+        {
+          "name": "Mycosynth Wellspring",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "nph"
+        },
+        {
+          "name": "Amplifire",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "R",
+          "type_line": "Creature - Elemental",
+          "oracle_text": "",
+          "set_code": "rna"
+        },
+        {
+          "name": "Soundwave, Sonic Spy",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BUW",
+          "type_line": "Legendary Artifact Creature - Robot",
+          "oracle_text": "",
+          "set_code": "bot"
+        },
+        {
+          "name": "Unexpected Results",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "GU",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "gtc"
+        },
+        {
+          "name": "Reg Barclay, Fidgety Fantasist",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "RU",
+          "type_line": "Legendary Creature - Human Artificer",
+          "oracle_text": "",
+          "set_code": "trc"
+        },
+        {
+          "name": "Wrath of God",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "W",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "10e"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Zacama, Primal Calamity",
+          "mana_cost": "",
+          "cmc": 9.0,
+          "colors": "GRW",
+          "type_line": "Legendary Creature - Elder Dinosaur",
+          "oracle_text": "",
+          "set_code": "rix"
+        },
+        {
+          "name": "Commit // Memory",
+          "mana_cost": "",
+          "cmc": 10.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "akh"
+        },
+        {
+          "name": "Metamorphic Blast",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Bribery",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "U",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "mmq"
+        },
+        {
+          "name": "Aetherspouts",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "m15"
+        },
+        {
+          "name": "Path to Exile",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "W",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "con"
+        },
+        {
+          "name": "Pongify",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "plc"
+        },
+        {
+          "name": "Soul-Scar Mage",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "R",
+          "type_line": "Creature - Human Wizard",
+          "oracle_text": "",
+          "set_code": "akh"
+        },
+        {
+          "name": "Leonardo, Worldly Warrior",
+          "mana_cost": "",
+          "cmc": 8.0,
+          "colors": "W",
+          "type_line": "Legendary Creature - Mutant Ninja Turtle",
+          "oracle_text": "",
+          "set_code": "tmc"
+        },
+        {
+          "name": "Consider",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "mid"
+        },
+        {
+          "name": "Wayfarer's Bauble",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "5dn"
+        },
+        {
+          "name": "Creative Technique",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "R",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "soc"
+        },
+        {
+          "name": "Sublime Epiphany",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "m21"
+        },
+        {
+          "name": "Chaos Mutation",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "RU",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "40k"
+        },
+        {
+          "name": "Ark of Hunger",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "RW",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "sos"
+        },
+        {
+          "name": "Glimpse of Tomorrow",
+          "mana_cost": "",
+          "cmc": 0.0,
+          "colors": "R",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "mh2"
+        },
+        {
+          "name": "Lightning Bolt",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "R",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "m11"
+        },
+        {
+          "name": "Three Steps Ahead",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Dazzling Sphinx",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "U",
+          "type_line": "Creature - Sphinx",
+          "oracle_text": "",
+          "set_code": "otc"
+        },
+        {
+          "name": "Suspend",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "mh2"
+        },
+        {
+          "name": "Sunbird's Invocation",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "R",
+          "type_line": "Enchantment",
+          "oracle_text": "",
+          "set_code": "xln"
+        },
+        {
+          "name": "Hypergenesis",
+          "mana_cost": "",
+          "cmc": 0.0,
+          "colors": "G",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "tsp"
+        }
+      ]
+    },
+    {
+      "player": 5,
+      "mainboard": [
+        {
+          "name": "Jill, Shiva's Dominant",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "U",
+          "type_line": "Legendary Creature - Human Noble Warrior",
+          "oracle_text": "",
+          "set_code": "fin"
+        },
+        {
+          "name": "Vraska, the Silencer",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BG",
+          "type_line": "Legendary Creature - Gorgon Assassin",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Soulherder",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "UW",
+          "type_line": "Creature - Spirit",
+          "oracle_text": "",
+          "set_code": "khc"
+        },
+        {
+          "name": "Depower",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "msh"
+        },
+        {
+          "name": "Villainous Wealth",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BGU",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "ktk"
+        },
+        {
+          "name": "Obscura Charm",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BUW",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "snc"
+        },
+        {
+          "name": "Boros Fury-Shield",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "W",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "rav"
+        },
+        {
+          "name": "Huatli's Final Strike",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "G",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "lci"
+        },
+        {
+          "name": "Ignis Scientia",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "GU",
+          "type_line": "Legendary Creature - Human Advisor",
+          "oracle_text": "",
+          "set_code": "fin"
+        },
+        {
+          "name": "Anointed Peacekeeper",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "W",
+          "type_line": "Creature - Human Cleric",
+          "oracle_text": "",
+          "set_code": "dmu"
+        },
+        {
+          "name": "Leitmotif Composer",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "U",
+          "type_line": "Creature - Human Bard",
+          "oracle_text": "",
+          "set_code": "soc"
+        },
+        {
+          "name": "Shardless Agent",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "GU",
+          "type_line": "Artifact Creature - Human Rogue",
+          "oracle_text": "",
+          "set_code": "mh2"
+        },
+        {
+          "name": "Ornithopter of Paradise",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact Creature - Thopter",
+          "oracle_text": "",
+          "set_code": "fdc"
+        },
+        {
+          "name": "Consult the Star Charts",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "eoe"
+        },
+        {
+          "name": "Primal Druid",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Creature - Human Druid",
+          "oracle_text": "",
+          "set_code": "emn"
+        },
+        {
+          "name": "Voice of Resurgence",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "GW",
+          "type_line": "Creature - Elemental",
+          "oracle_text": "",
+          "set_code": "dgm"
+        },
+        {
+          "name": "Mercurial Spelldancer",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Creature - Phyrexian Rogue",
+          "oracle_text": "",
+          "set_code": "one"
+        },
+        {
+          "name": "Arcane Denial",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "all"
+        },
+        {
+          "name": "Talisman of Unity",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "mrd"
+        },
+        {
+          "name": "Talisman of Conviction",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "tdc"
+        },
+        {
+          "name": "Invasion of Ixalan",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Battle - Siege",
+          "oracle_text": "",
+          "set_code": "mom"
+        },
+        {
+          "name": "Brindle Shoat",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Creature - Boar",
+          "oracle_text": "",
+          "set_code": "2x2"
+        },
+        {
+          "name": "Lonis, Cryptozoologist",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "GU",
+          "type_line": "Legendary Creature - Snake Elf Scout",
+          "oracle_text": "",
+          "set_code": "mkc"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Cult of Skaro",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BRU",
+          "type_line": "Legendary Artifact Creature - Dalek",
+          "oracle_text": "",
+          "set_code": "who"
+        },
+        {
+          "name": "Maelstrom Wanderer",
+          "mana_cost": "",
+          "cmc": 8.0,
+          "colors": "GRU",
+          "type_line": "Legendary Creature - Elemental",
+          "oracle_text": "",
+          "set_code": "ecc"
+        },
+        {
+          "name": "Godsire",
+          "mana_cost": "",
+          "cmc": 8.0,
+          "colors": "GRW",
+          "type_line": "Creature - Beast",
+          "oracle_text": "",
+          "set_code": "ala"
+        },
+        {
+          "name": "Geist-Honored Monk",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "W",
+          "type_line": "Creature - Human Monk",
+          "oracle_text": "",
+          "set_code": "isd"
+        },
+        {
+          "name": "Angel of the Ruins",
+          "mana_cost": "",
+          "cmc": 7.0,
+          "colors": "W",
+          "type_line": "Artifact Creature - Angel",
+          "oracle_text": "",
+          "set_code": "fdc"
+        },
+        {
+          "name": "Crashing Footfalls",
+          "mana_cost": "",
+          "cmc": 0.0,
+          "colors": "G",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "mh1"
+        },
+        {
+          "name": "Ponder",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "U",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "m12"
+        },
+        {
+          "name": "Nethroi, Apex of Death",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "BGW",
+          "type_line": "Legendary Creature - Cat Nightmare Beast",
+          "oracle_text": "",
+          "set_code": "iko"
+        },
+        {
+          "name": "Kimahri, Valiant Guardian",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "GU",
+          "type_line": "Legendary Creature - Cat Warrior",
+          "oracle_text": "",
+          "set_code": "fic"
+        },
+        {
+          "name": "Thassa, Deep-Dwelling",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "U",
+          "type_line": "Legendary Enchantment Creature - God",
+          "oracle_text": "",
+          "set_code": "thb"
+        },
+        {
+          "name": "Mu Yanling, Wind Rider",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "U",
+          "type_line": "Legendary Creature - Human Wizard Pilot",
+          "oracle_text": "",
+          "set_code": "dft"
+        },
+        {
+          "name": "Esper Sentinel",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "W",
+          "type_line": "Artifact Creature - Human Soldier",
+          "oracle_text": "",
+          "set_code": "h2r"
+        },
+        {
+          "name": "Squirrel Sanctuary",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "G",
+          "type_line": "Enchantment",
+          "oracle_text": "",
+          "set_code": "mh2"
+        },
+        {
+          "name": "Mist-Cloaked Herald",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "U",
+          "type_line": "Creature - Merfolk Warrior",
+          "oracle_text": "",
+          "set_code": "rix"
+        },
+        {
+          "name": "Solemn Simulacrum",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "",
+          "type_line": "Artifact Creature - Golem",
+          "oracle_text": "",
+          "set_code": "fdn"
+        },
+        {
+          "name": "Aang, at the Crossroads",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "GUW",
+          "type_line": "Legendary Creature - Human Avatar Ally",
+          "oracle_text": "",
+          "set_code": "tla"
+        },
+        {
+          "name": "Commander Spock",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "GUW",
+          "type_line": "Legendary Creature - Vulcan Human Scientist",
+          "oracle_text": "",
+          "set_code": "trc"
+        },
+        {
+          "name": "Faerie Artisans",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "U",
+          "type_line": "Creature - Faerie Artificer",
+          "oracle_text": "",
+          "set_code": "cmm"
+        },
+        {
+          "name": "The Legend of Kuruk",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "U",
+          "type_line": "Enchantment - Saga",
+          "oracle_text": "",
+          "set_code": "tla"
+        },
+        {
+          "name": "Angel of the Dire Hour",
+          "mana_cost": "",
+          "cmc": 7.0,
+          "colors": "W",
+          "type_line": "Creature - Angel",
+          "oracle_text": "",
+          "set_code": "jmp"
+        },
+        {
+          "name": "Ephemerate",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "W",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "mh1"
+        },
+        {
+          "name": "Llanowar Elves",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "G",
+          "type_line": "Creature - Elf Druid",
+          "oracle_text": "",
+          "set_code": "dom"
+        }
+      ]
+    },
+    {
+      "player": 6,
+      "mainboard": [
+        {
+          "name": "Braids, Arisen Nightmare",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Legendary Creature - Nightmare",
+          "oracle_text": "",
+          "set_code": "dmu"
+        },
+        {
+          "name": "Kirk, Commanding Officer",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "RW",
+          "type_line": "Legendary Creature - Human Officer",
+          "oracle_text": "",
+          "set_code": "trk"
+        },
+        {
+          "name": "Sword of Forge and Frontier",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "",
+          "type_line": "Artifact - Equipment",
+          "oracle_text": "",
+          "set_code": "one"
+        },
+        {
+          "name": "Plasma Cascade",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "trk"
+        },
+        {
+          "name": "Captain James T. Kirk",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Legendary Creature - Human Officer",
+          "oracle_text": "",
+          "set_code": "trk"
+        },
+        {
+          "name": "Kolaghan's Command",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BR",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "dtk"
+        },
+        {
+          "name": "Brigid, Clachan's Heart",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "W",
+          "type_line": "Legendary Creature - Kithkin Warrior",
+          "oracle_text": "",
+          "set_code": "ecl"
+        },
+        {
+          "name": "Merieke Ri Berit",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BUW",
+          "type_line": "Legendary Creature - Human",
+          "oracle_text": "",
+          "set_code": "tsb"
+        },
+        {
+          "name": "Toxic Deluge",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "soc"
+        },
+        {
+          "name": "Calibrated Blast",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "mh2"
+        },
+        {
+          "name": "Flickerwisp",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "W",
+          "type_line": "Creature - Elemental",
+          "oracle_text": "",
+          "set_code": "eve"
+        },
+        {
+          "name": "Wild Magic Surge",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "R",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "clb"
+        },
+        {
+          "name": "Carrionette",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Creature - Skeleton",
+          "oracle_text": "",
+          "set_code": "tmp"
+        },
+        {
+          "name": "Talisman of Indulgence",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "mrd"
+        },
+        {
+          "name": "Demonic Ruckus",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "R",
+          "type_line": "Enchantment - Aura",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Summon: Brynhildr",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "R",
+          "type_line": "Enchantment Creature - Saga Knight",
+          "oracle_text": "",
+          "set_code": "fin"
+        },
+        {
+          "name": "Bloodghast",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Creature - Vampire Spirit",
+          "oracle_text": "",
+          "set_code": "dft"
+        },
+        {
+          "name": "Shoreline Looter",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "U",
+          "type_line": "Creature - Rat Rogue",
+          "oracle_text": "",
+          "set_code": "blb"
+        },
+        {
+          "name": "Cool but Rude",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "R",
+          "type_line": "Enchantment - Class",
+          "oracle_text": "",
+          "set_code": "tmt"
+        },
+        {
+          "name": "Nether Traitor",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Creature - Spirit",
+          "oracle_text": "",
+          "set_code": "tsp"
+        },
+        {
+          "name": "Accursed Marauder",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Creature - Zombie Warrior",
+          "oracle_text": "",
+          "set_code": "mh3"
+        },
+        {
+          "name": "Charming Prince",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Creature - Human Noble",
+          "oracle_text": "",
+          "set_code": "eld"
+        },
+        {
+          "name": "Talisman of Progress",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "mrd"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Flesh // Blood",
+          "mana_cost": "",
+          "cmc": 7.0,
+          "colors": "BGR",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "dgm"
+        },
+        {
+          "name": "Ashad, the Lone Cyberman",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BRU",
+          "type_line": "Legendary Artifact Creature - Cyberman",
+          "oracle_text": "",
+          "set_code": "who"
+        },
+        {
+          "name": "Deadly Cover-Up",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "B",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "mkm"
+        },
+        {
+          "name": "Lightning Axe",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "R",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "soi"
+        },
+        {
+          "name": "Helpful Hunter",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Creature - Cat",
+          "oracle_text": "",
+          "set_code": "fdn"
+        },
+        {
+          "name": "Crabomination",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "B",
+          "type_line": "Creature - Crab Demon",
+          "oracle_text": "",
+          "set_code": "mh3"
+        },
+        {
+          "name": "Cavalier of Thorns",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "G",
+          "type_line": "Creature - Elemental Knight",
+          "oracle_text": "",
+          "set_code": "m20"
+        },
+        {
+          "name": "Prismatic Ending",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "W",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "mh2"
+        },
+        {
+          "name": "Battlefield Raptor",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "W",
+          "type_line": "Creature - Bird",
+          "oracle_text": "",
+          "set_code": "khm"
+        },
+        {
+          "name": "U.S.S. Discovery, at Black Alert",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "G",
+          "type_line": "Legendary Artifact - Spacecraft",
+          "oracle_text": "",
+          "set_code": "trk"
+        },
+        {
+          "name": "Stingcaster Mage",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "R",
+          "type_line": "Creature - Human Wizard",
+          "oracle_text": "",
+          "set_code": "fra"
+        },
+        {
+          "name": "Kykar, Wind's Fury",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "RUW",
+          "type_line": "Legendary Creature - Bird Wizard",
+          "oracle_text": "",
+          "set_code": "m20"
+        },
+        {
+          "name": "Anoint with Affliction",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "one"
+        },
+        {
+          "name": "Daretti, Rocketeer Engineer",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "R",
+          "type_line": "Legendary Creature - Goblin Artificer",
+          "oracle_text": "",
+          "set_code": "dft"
+        },
+        {
+          "name": "Court of Locthwain",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "B",
+          "type_line": "Enchantment",
+          "oracle_text": "",
+          "set_code": "woc"
+        },
+        {
+          "name": "Blink",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BU",
+          "type_line": "Enchantment - Saga",
+          "oracle_text": "",
+          "set_code": "who"
+        },
+        {
+          "name": "Giant Killer",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "W",
+          "type_line": "Creature - Human Peasant",
+          "oracle_text": "",
+          "set_code": "eld"
+        },
+        {
+          "name": "Ghired, Conclave Exile",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "GRW",
+          "type_line": "Legendary Creature - Human Shaman",
+          "oracle_text": "",
+          "set_code": "c19"
+        },
+        {
+          "name": "Biotransference",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "B",
+          "type_line": "Enchantment",
+          "oracle_text": "",
+          "set_code": "40k"
+        },
+        {
+          "name": "Thalia and The Gitrog Monster",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BGW",
+          "type_line": "Legendary Creature - Human Frog Horror",
+          "oracle_text": "",
+          "set_code": "mom"
+        },
+        {
+          "name": "Gutterbones",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "B",
+          "type_line": "Creature - Skeleton Warrior",
+          "oracle_text": "",
+          "set_code": "rna"
+        },
+        {
+          "name": "Guide of Souls",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "W",
+          "type_line": "Creature - Human Cleric",
+          "oracle_text": "",
+          "set_code": "mh3"
+        }
+      ]
+    },
+    {
+      "player": 7,
+      "mainboard": [
+        {
+          "name": "Fire Navy Trebuchet",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Artifact Creature - Wall",
+          "oracle_text": "",
+          "set_code": "tla"
+        },
+        {
+          "name": "Cauldron of Essence",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BG",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "sos"
+        },
+        {
+          "name": "Stroke of Midnight",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "W",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "woe"
+        },
+        {
+          "name": "Warren Soultrader",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Creature - Zombie Goblin Wizard",
+          "oracle_text": "",
+          "set_code": "mh3"
+        },
+        {
+          "name": "Abzan Ascendancy",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BGW",
+          "type_line": "Enchantment",
+          "oracle_text": "",
+          "set_code": "ktk"
+        },
+        {
+          "name": "Endless Foot Assault",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "W",
+          "type_line": "Enchantment",
+          "oracle_text": "",
+          "set_code": "tmc"
+        },
+        {
+          "name": "Search for Tomorrow",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "G",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "tsp"
+        },
+        {
+          "name": "Banisher Priest",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "W",
+          "type_line": "Creature - Human Cleric",
+          "oracle_text": "",
+          "set_code": "m14"
+        },
+        {
+          "name": "Kaya's Guile",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BW",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "mh1"
+        },
+        {
+          "name": "Freestrider Lookout",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "G",
+          "type_line": "Creature - Human Rogue",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Cunning Rhetoric",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Enchantment",
+          "oracle_text": "",
+          "set_code": "otc"
+        },
+        {
+          "name": "Indoraptor, the Perfect Hybrid",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BGR",
+          "type_line": "Legendary Creature - Dinosaur Mutant",
+          "oracle_text": "",
+          "set_code": "rex"
+        },
+        {
+          "name": "Blight Mound",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "B",
+          "type_line": "Enchantment",
+          "oracle_text": "",
+          "set_code": "soc"
+        },
+        {
+          "name": "Chevill, Bane of Monsters",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "BG",
+          "type_line": "Legendary Creature - Human Rogue",
+          "oracle_text": "",
+          "set_code": "iko"
+        },
+        {
+          "name": "Battle Menu",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "fin"
+        },
+        {
+          "name": "Bristlebane Battler",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Creature - Kithkin Soldier",
+          "oracle_text": "",
+          "set_code": "ecl"
+        },
+        {
+          "name": "Moonsilver Key",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "mid"
+        },
+        {
+          "name": "Compel Brutality",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "fra"
+        },
+        {
+          "name": "Assert Perfection",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "ecl"
+        },
+        {
+          "name": "Dauthi Voidwalker",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Creature - Dauthi Rogue",
+          "oracle_text": "",
+          "set_code": "tdc"
+        },
+        {
+          "name": "Silverquill Charm",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "BW",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "sos"
+        },
+        {
+          "name": "Samwise Gamgee",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "GW",
+          "type_line": "Legendary Creature - Halfling Peasant",
+          "oracle_text": "",
+          "set_code": "ltr"
+        },
+        {
+          "name": "Blood Artist",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "B",
+          "type_line": "Creature - Vampire",
+          "oracle_text": "",
+          "set_code": "avr"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Pactdoll Terror",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "B",
+          "type_line": "Artifact Creature - Toy",
+          "oracle_text": "",
+          "set_code": "dft"
+        },
+        {
+          "name": "Beloved Princess",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "W",
+          "type_line": "Creature - Human Noble",
+          "oracle_text": "",
+          "set_code": "eld"
+        },
+        {
+          "name": "Overlord of the Mistmoors",
+          "mana_cost": "",
+          "cmc": 7.0,
+          "colors": "W",
+          "type_line": "Enchantment Creature - Avatar Horror",
+          "oracle_text": "",
+          "set_code": "dsk"
+        },
+        {
+          "name": "Lost Jitte",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "",
+          "type_line": "Legendary Artifact - Equipment",
+          "oracle_text": "",
+          "set_code": "big"
+        },
+        {
+          "name": "Gaea's Will",
+          "mana_cost": "",
+          "cmc": 0.0,
+          "colors": "G",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "mh2"
+        },
+        {
+          "name": "World Map",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "",
+          "type_line": "Artifact",
+          "oracle_text": "",
+          "set_code": "fin"
+        },
+        {
+          "name": "Bloodforged Battle-Axe",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "",
+          "type_line": "Artifact - Equipment",
+          "oracle_text": "",
+          "set_code": "pip"
+        },
+        {
+          "name": "The Mimeoplasm",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "BGU",
+          "type_line": "Legendary Creature - Ooze",
+          "oracle_text": "",
+          "set_code": "otc"
+        },
+        {
+          "name": "Ravenous Chupacabra",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "B",
+          "type_line": "Creature - Beast Horror",
+          "oracle_text": "",
+          "set_code": "rix"
+        },
+        {
+          "name": "Fecund Greenshell",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "G",
+          "type_line": "Creature - Elemental Turtle",
+          "oracle_text": "",
+          "set_code": "blb"
+        },
+        {
+          "name": "Carrion Feeder",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "B",
+          "type_line": "Creature - Zombie",
+          "oracle_text": "",
+          "set_code": "scg"
+        },
+        {
+          "name": "Chiss-Goria, Forge Tyrant",
+          "mana_cost": "",
+          "cmc": 9.0,
+          "colors": "R",
+          "type_line": "Legendary Creature - Dragon",
+          "oracle_text": "",
+          "set_code": "onc"
+        },
+        {
+          "name": "Wandering Archaic",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "",
+          "type_line": "Creature - Avatar",
+          "oracle_text": "",
+          "set_code": "stx"
+        },
+        {
+          "name": "Caesar, Legion's Emperor",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "BRW",
+          "type_line": "Legendary Creature - Human Soldier",
+          "oracle_text": "",
+          "set_code": "pip"
+        },
+        {
+          "name": "Scion of Calamity",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "G",
+          "type_line": "Creature - Dinosaur",
+          "oracle_text": "",
+          "set_code": "lcc"
+        },
+        {
+          "name": "Elegy Acolyte",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "B",
+          "type_line": "Creature - Human Cleric",
+          "oracle_text": "",
+          "set_code": "eoe"
+        },
+        {
+          "name": "Questing Beast",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "G",
+          "type_line": "Legendary Creature - Beast",
+          "oracle_text": "",
+          "set_code": "eld"
+        },
+        {
+          "name": "Dion, Bahamut's Dominant",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "W",
+          "type_line": "Legendary Creature - Human Noble Knight",
+          "oracle_text": "",
+          "set_code": "fin"
+        },
+        {
+          "name": "Railway Brawler",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "G",
+          "type_line": "Creature - Rhino Warrior",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Bismuth Mindrender",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "",
+          "type_line": "Creature - Eldrazi",
+          "oracle_text": "",
+          "set_code": "m3c"
+        },
+        {
+          "name": "The Dawning Archaic",
+          "mana_cost": "",
+          "cmc": 10.0,
+          "colors": "",
+          "type_line": "Legendary Creature - Avatar",
+          "oracle_text": "",
+          "set_code": "sos"
+        },
+        {
+          "name": "Vaultborn Tyrant",
+          "mana_cost": "",
+          "cmc": 7.0,
+          "colors": "G",
+          "type_line": "Creature - Dinosaur",
+          "oracle_text": "",
+          "set_code": "big"
+        }
+      ]
+    },
+    {
+      "player": 8,
+      "mainboard": [
+        {
+          "name": "Brazen Borrower",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "U",
+          "type_line": "Creature - Faerie Rogue",
+          "oracle_text": "",
+          "set_code": "eld"
+        },
+        {
+          "name": "Lorehold Archivist",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "RW",
+          "type_line": "Creature - Dwarf Artificer",
+          "oracle_text": "",
+          "set_code": "soc"
+        },
+        {
+          "name": "Punishing Punch",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "G",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "msh"
+        },
+        {
+          "name": "Huatli, Poet of Unity",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "G",
+          "type_line": "Legendary Creature - Human Warrior Bard",
+          "oracle_text": "",
+          "set_code": "lci"
+        },
+        {
+          "name": "Elite Spellbinder",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "W",
+          "type_line": "Creature - Human Cleric",
+          "oracle_text": "",
+          "set_code": "stx"
+        },
+        {
+          "name": "Sword of Body and Mind",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "",
+          "type_line": "Artifact - Equipment",
+          "oracle_text": "",
+          "set_code": "som"
+        },
+        {
+          "name": "Dr. Leonard \"Bones\" McCoy",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "G",
+          "type_line": "Legendary Creature - Human Doctor",
+          "oracle_text": "",
+          "set_code": "trk"
+        },
+        {
+          "name": "Slimefoot and Squee",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "BGR",
+          "type_line": "Legendary Creature - Fungus Goblin",
+          "oracle_text": "",
+          "set_code": "moc"
+        },
+        {
+          "name": "Tersa Lightshatter",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Legendary Creature - Orc Wizard",
+          "oracle_text": "",
+          "set_code": "tdm"
+        },
+        {
+          "name": "Chomping Changeling",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "G",
+          "type_line": "Creature - Shapeshifter",
+          "oracle_text": "",
+          "set_code": "ecl"
+        },
+        {
+          "name": "Burning-Tree Shaman",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "GR",
+          "type_line": "Creature - Centaur Shaman",
+          "oracle_text": "",
+          "set_code": "gpt"
+        },
+        {
+          "name": "Fishing Gear",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "",
+          "type_line": "Artifact - Equipment",
+          "oracle_text": "",
+          "set_code": "fic"
+        },
+        {
+          "name": "Guff Rewrites History",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "R",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "cmm"
+        },
+        {
+          "name": "Guardian of Faith",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "W",
+          "type_line": "Creature - Spirit Knight",
+          "oracle_text": "",
+          "set_code": "afr"
+        },
+        {
+          "name": "Elvish Rejuvenator",
+          "mana_cost": "",
+          "cmc": 3.0,
+          "colors": "G",
+          "type_line": "Creature - Elf Druid",
+          "oracle_text": "",
+          "set_code": "m19"
+        },
+        {
+          "name": "Viridian Emissary",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Creature - Phyrexian Elf Scout",
+          "oracle_text": "",
+          "set_code": "mbs"
+        },
+        {
+          "name": "Astrid Peth",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Legendary Creature - Human",
+          "oracle_text": "",
+          "set_code": "who"
+        },
+        {
+          "name": "Gala Greeters",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Creature - Elf Druid",
+          "oracle_text": "",
+          "set_code": "snc"
+        },
+        {
+          "name": "Elvish Visionary",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "G",
+          "type_line": "Creature - Elf Shaman",
+          "oracle_text": "",
+          "set_code": "ori"
+        },
+        {
+          "name": "Case of the Gateway Express",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Enchantment - Case",
+          "oracle_text": "",
+          "set_code": "mkm"
+        },
+        {
+          "name": "Bounty Agent",
+          "mana_cost": "",
+          "cmc": 2.0,
+          "colors": "W",
+          "type_line": "Creature - Human Soldier",
+          "oracle_text": "",
+          "set_code": "grn"
+        },
+        {
+          "name": "Gemrazer",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "G",
+          "type_line": "Creature - Beast",
+          "oracle_text": "",
+          "set_code": "iko"
+        },
+        {
+          "name": "Reconnaissance Partition",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "",
+          "type_line": "Artifact Creature - Borg",
+          "oracle_text": "",
+          "set_code": "trc"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Bloodbraid Elf",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "GR",
+          "type_line": "Creature - Elf Berserker",
+          "oracle_text": "",
+          "set_code": "arb"
+        },
+        {
+          "name": "Capricious Hellraiser",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "R",
+          "type_line": "Creature - Phyrexian Dragon",
+          "oracle_text": "",
+          "set_code": "one"
+        },
+        {
+          "name": "Witch Enchanter",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "W",
+          "type_line": "Creature - Human Warlock",
+          "oracle_text": "",
+          "set_code": "mh3"
+        },
+        {
+          "name": "Monastery Swiftspear",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "R",
+          "type_line": "Creature - Human Monk",
+          "oracle_text": "",
+          "set_code": "bro"
+        },
+        {
+          "name": "Make Your Own Luck",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "GU",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "otj"
+        },
+        {
+          "name": "Trumpeting Carnosaur",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "R",
+          "type_line": "Creature - Dinosaur",
+          "oracle_text": "",
+          "set_code": "lci"
+        },
+        {
+          "name": "Affectionate Indrik",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "G",
+          "type_line": "Creature - Beast",
+          "oracle_text": "",
+          "set_code": "fdn"
+        },
+        {
+          "name": "Jeskai Revelation",
+          "mana_cost": "",
+          "cmc": 7.0,
+          "colors": "RUW",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "tdm"
+        },
+        {
+          "name": "Amareth, the Lustrous",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "GUW",
+          "type_line": "Legendary Creature - Dragon",
+          "oracle_text": "",
+          "set_code": "cmr"
+        },
+        {
+          "name": "Torsten, Founder of Benalia",
+          "mana_cost": "",
+          "cmc": 7.0,
+          "colors": "GW",
+          "type_line": "Legendary Creature - Human Soldier",
+          "oracle_text": "",
+          "set_code": "dmc"
+        },
+        {
+          "name": "Drizzt Do'Urden",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "GW",
+          "type_line": "Legendary Creature - Elf Ranger",
+          "oracle_text": "",
+          "set_code": "afr"
+        },
+        {
+          "name": "Bloodbraid Challenger",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "GR",
+          "type_line": "Creature - Elf Berserker",
+          "oracle_text": "",
+          "set_code": "m3c"
+        },
+        {
+          "name": "Fury",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "R",
+          "type_line": "Creature - Elemental Incarnation",
+          "oracle_text": "",
+          "set_code": "ecc"
+        },
+        {
+          "name": "Elvish Mystic",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "G",
+          "type_line": "Creature - Elf Druid",
+          "oracle_text": "",
+          "set_code": "m15"
+        },
+        {
+          "name": "Snarl Song",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "G",
+          "type_line": "Sorcery",
+          "oracle_text": "",
+          "set_code": "sos"
+        },
+        {
+          "name": "District Mascot",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "G",
+          "type_line": "Creature - Dog Mount",
+          "oracle_text": "",
+          "set_code": "dft"
+        },
+        {
+          "name": "Arasta of the Endless Web",
+          "mana_cost": "",
+          "cmc": 4.0,
+          "colors": "G",
+          "type_line": "Legendary Enchantment Creature - Spider",
+          "oracle_text": "",
+          "set_code": "thb"
+        },
+        {
+          "name": "Etherium-Horn Sorcerer",
+          "mana_cost": "",
+          "cmc": 6.0,
+          "colors": "RU",
+          "type_line": "Artifact Creature - Minotaur Wizard Sorcerer",
+          "oracle_text": "",
+          "set_code": "c17"
+        },
+        {
+          "name": "Thragtusk",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "G",
+          "type_line": "Creature - Beast",
+          "oracle_text": "",
+          "set_code": "m13"
+        },
+        {
+          "name": "Swords to Plowshares",
+          "mana_cost": "",
+          "cmc": 1.0,
+          "colors": "W",
+          "type_line": "Instant",
+          "oracle_text": "",
+          "set_code": "ice"
+        },
+        {
+          "name": "Bloomvine Regent",
+          "mana_cost": "",
+          "cmc": 5.0,
+          "colors": "G",
+          "type_line": "Creature - Dragon",
+          "oracle_text": "",
+          "set_code": "tdm"
+        },
+        {
+          "name": "Chancellor of the Annex",
+          "mana_cost": "",
+          "cmc": 7.0,
+          "colors": "W",
+          "type_line": "Creature - Phyrexian Angel",
+          "oracle_text": "",
+          "set_code": "nph"
+        }
+      ]
+    }
+  ],
+  "analysis": {
+    "archetype_representation": {
+      "Esper Control": 1,
+      "Grixis Artifacts": 1,
+      "Jund Midrange": 3,
+      "Jeskai Spellslinger": 1,
+      "Bant Blink": 1,
+      "Mardu Aggro": 0,
+      "Abzan Sacrifice": 0,
+      "Naya Big Creatures": 1,
+      "Sultai Theft": 0,
+      "Temur Effective Chaos": 0
+    },
+    "archetype_win_rates": {
+      "Esper Control": 0.493,
+      "Grixis Artifacts": 0.507,
+      "Jund Midrange": 0.468,
+      "Jeskai Spellslinger": 0.536,
+      "Bant Blink": 0.567,
+      "Mardu Aggro": null,
+      "Abzan Sacrifice": 0.2,
+      "Naya Big Creatures": 0.537,
+      "Sultai Theft": null,
+      "Temur Effective Chaos": null
+    },
+    "most_late_picked": [],
+    "mana": [
+      {
+        "deck": 1,
+        "lands": 0,
+        "spells": 45
+      },
+      {
+        "deck": 2,
+        "lands": 0,
+        "spells": 45
+      },
+      {
+        "deck": 3,
+        "lands": 0,
+        "spells": 45
+      },
+      {
+        "deck": 4,
+        "lands": 0,
+        "spells": 45
+      },
+      {
+        "deck": 5,
+        "lands": 0,
+        "spells": 45
+      },
+      {
+        "deck": 6,
+        "lands": 0,
+        "spells": 45
+      },
+      {
+        "deck": 7,
+        "lands": 0,
+        "spells": 45
+      },
+      {
+        "deck": 8,
+        "lands": 0,
+        "spells": 45
+      }
+    ]
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "state": "plan_test_state.json",
+  "valid": true,
+  "errors": [],
+  "settings": {
+    "players": 4,
+    "packs": 3,
+    "pack_size": 15,
+    "finished": true
+  },
+  "history_entries": 45,
+  "pass_directions": {
+    "left": 24,
+    "right": 21
+  },
+  "fallback_picks": 0,
+  "seats": [
+    {
+      "seat": 1,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 14,
+        "U": 9,
+        "B": 8,
+        "R": 9,
+        "G": 17
+      },
+      "lands": 0,
+      "cards": [
+        "Bristlebane Battler",
+        "Airbender Ascension",
+        "Scion of Calamity",
+        "Vengeance",
+        "Wildgrowth Archaic",
+        "Spell Queller",
+        "Maelstrom Wanderer",
+        "Mystic Confluence",
+        "Endless Foot Assault",
+        "Ghostly Pilferer",
+        "Sword of Feast and Famine",
+        "Carrion Feeder",
+        "Thalia and The Gitrog Monster",
+        "Withering Torment",
+        "Stingerback Terror",
+        "Binding the Old Gods",
+        "Cool but Rude",
+        "D\u00e1in Ironfoot",
+        "Talisman of Resilience",
+        "Loxodon Hierarch",
+        "Guff Rewrites History",
+        "Roon of the Hidden Realm",
+        "Realmbreaker, the Invasion Tree",
+        "Reconnaissance Partition",
+        "Glamdring",
+        "Suspend",
+        "Siphon Insight",
+        "Lagrella, the Magpie",
+        "Cruelclaw's Heist",
+        "Ghired, Conclave Exile",
+        "Dead Man's Chest",
+        "Blessed Sanctuary",
+        "Arboreal Grazer",
+        "Birthing Ritual",
+        "Spinner of Souls",
+        "Death's Oasis",
+        "Cavalier of Thorns",
+        "Exorcise",
+        "Aether Channeler",
+        "Gaea's Will",
+        "Geist-Honored Monk",
+        "U.S.S. Discovery, at Black Alert",
+        "Magmablood Archaic",
+        "Aurelia, the Law Above",
+        "Capricious Hellraiser"
+      ]
+    },
+    {
+      "seat": 2,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 11,
+        "U": 12,
+        "B": 15,
+        "R": 6,
+        "G": 13
+      },
+      "lands": 0,
+      "cards": [
+        "Zulaport Cutthroat",
+        "Crashing Footfalls",
+        "Felothar, Dawn of the Abzan",
+        "Stroke of Midnight",
+        "Perplex",
+        "Flesh // Blood",
+        "Elite Spellbinder",
+        "Sword of Hearth and Home",
+        "Torsten, Founder of Benalia",
+        "Kykar, Zephyr Awakener",
+        "Invasion of Gobakhan",
+        "Emberheart Challenger",
+        "Tsagan, Raider Warlord",
+        "Crystal Dragon",
+        "Kotis, the Fangkeeper",
+        "Mist-Cloaked Herald",
+        "Compel Brutality",
+        "Path to Exile",
+        "Unexpected Results",
+        "Arasta of the Endless Web",
+        "Warren Soultrader",
+        "Bilbo, Thief in the Night",
+        "Thundertrap Trainer",
+        "Ponder",
+        "Big Game Hunter",
+        "Thragtusk",
+        "Bloodghast",
+        "Elegy Acolyte",
+        "Zacama, Primal Calamity",
+        "Creative Technique",
+        "Blessed Ghoul",
+        "Voice of Resurgence",
+        "Avenger of the Fallen",
+        "Railway Brawler",
+        "Venerated Stormsinger",
+        "Pactdoll Terror",
+        "Curate",
+        "Depower",
+        "Blur",
+        "Donatello, Way with Machines",
+        "Huatli, Poet of Unity",
+        "Sword of Body and Mind",
+        "Cosmic Cube",
+        "Vraska, the Silencer",
+        "Sunbird's Invocation"
+      ]
+    },
+    {
+      "seat": 3,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 7,
+        "U": 11,
+        "B": 11,
+        "R": 10,
+        "G": 11
+      },
+      "lands": 1,
+      "cards": [
+        "Elvish Rejuvenator",
+        "Chevill, Bane of Monsters",
+        "Bag of Devouring",
+        "Ashnod, Flesh Mechanist",
+        "Exuberant Fuseling",
+        "Charforger",
+        "Angel of the Ruins",
+        "Talisman of Indulgence",
+        "Repeal",
+        "Sword of Fire and Ice",
+        "Pongify",
+        "Cavalier of Dawn",
+        "Ashad, the Lone Cyberman",
+        "Wheel of Fate",
+        "Glimpse of Tomorrow",
+        "Arcbound Condor",
+        "Nimble Brigand",
+        "Animate Dead",
+        "Gemrazer",
+        "Blightwing Bandit",
+        "Arcbound Crusher",
+        "Talisman of Unity",
+        "Bloomvine Regent",
+        "Brass's Tunnel-Grinder",
+        "Dr. Leonard \"Bones\" McCoy",
+        "Fblthp, Impossibly Lost",
+        "Samwise Gamgee",
+        "Case of the Gateway Express",
+        "Haliya, Guided by Light",
+        "Slickshot Show-Off",
+        "Solemn Simulacrum",
+        "Talisman of Progress",
+        "Troop of Ponies",
+        "Tersa Lightshatter",
+        "Assert Perfection",
+        "Deep-Sea Kraken",
+        "Black Cat, Cunning Thief",
+        "Talisman of Impulse",
+        "Esper Charm",
+        "Daretti, Rocketeer Engineer",
+        "Feed the Swarm",
+        "Songcrafter Mage",
+        "Lonis, Cryptozoologist",
+        "Illuna, Apex of Wishes",
+        "Amareth, the Lustrous"
+      ]
+    },
+    {
+      "seat": 4,
+      "picked_count": 45,
+      "unique_picks": 45,
+      "duplicate_picks": [],
+      "colors": {
+        "W": 12,
+        "U": 10,
+        "B": 7,
+        "R": 7,
+        "G": 5
+      },
+      "lands": 0,
+      "cards": [
+        "Primal Druid",
+        "Mycosynth Wellspring",
+        "Talisman of Creativity",
+        "Dream-Thief's Bandana",
+        "Soul-Scar Mage",
+        "Goblin Guide",
+        "Beza, the Bounding Spring",
+        "Sundering Archaic",
+        "Talisman of Conviction",
+        "Sword of Light and Shadow",
+        "Bribery",
+        "Faerie Artisans",
+        "Merieke Ri Berit",
+        "Beluna's Gatekeeper",
+        "Aang, at the Crossroads",
+        "Warlock Class",
+        "Chancellor of the Annex",
+        "Fiery Confluence",
+        "Gonti, Night Minister",
+        "Emancipation Angel",
+        "Condemn",
+        "Trumpeting Carnosaur",
+        "Forsaken Miner",
+        "Mu Yanling, Wind Rider",
+        "Azorius Charm",
+        "Ensign Pavel Chekov",
+        "Make Your Own Luck",
+        "Lukka, Coppercoat Outcast",
+        "Jill, Shiva's Dominant",
+        "The Dawning Archaic",
+        "Swords to Plowshares",
+        "Marionette Apprentice",
+        "Llanowar Elves",
+        "Bronzebeak Foragers",
+        "Shifting Shadow",
+        "Shardless Agent",
+        "Bilbo, Luckwearer",
+        "Beloved Princess",
+        "Vat of Rebirth",
+        "Battle Menu",
+        "Sword of Forge and Frontier",
+        "Godsire",
+        "Invasion of Kaladesh",
+        "Orzhov Charm",
+        "Wandering Archaic"
+      ]
+    }
+  ],
+  "seat_plans": [
+    {
+      "colors": [
+        "G",
+        "R",
+        "W",
+        "U"
+      ],
+      "archetype_candidates": [
+        "Midrange",
+        "Ramp",
+        "Token synergy"
+      ],
+      "core_synergies": [
+        "Graveyard recursion",
+        "Token generation",
+        "Creature counters"
+      ],
+      "curve_needs": [
+        "Early ramp",
+        "Stable top-end",
+        "Efficient removal"
+      ],
+      "priorities": [
+        "Ramp",
+        "Card advantage",
+        "Win conditions"
+      ],
+      "avoid": [
+        "Off-color expensive spells"
+      ],
+      "confidence": 0.95,
+      "last_rationale": "Pick Capricious Hellraiser to enable graveyard synergy and ramp in RGWU midrange with heavy top end."
+    },
+    {
+      "colors": [
+        "B",
+        "G",
+        "W",
+        "U"
+      ],
+      "archetype_candidates": [
+        "Midrange",
+        "Sacrifice"
+      ],
+      "core_synergies": [
+        "Life gain",
+        "Token generation",
+        "Sacrifice"
+      ],
+      "curve_needs": [
+        "Low-curve creatures",
+        "Interaction spells",
+        "Recursion"
+      ],
+      "priorities": [
+        "Card draw",
+        "Efficient interaction",
+        "Recursion"
+      ],
+      "avoid": [
+        "Heavy splashes"
+      ],
+      "confidence": 0.94,
+      "last_rationale": "Pick Sunbird's Invocation to leverage casting spells and generate card advantage in BGWU midrange."
+    },
+    {
+      "colors": [
+        "G",
+        "R",
+        "U",
+        "W"
+      ],
+      "archetype_candidates": [
+        "Midrange",
+        "Artifact synergy"
+      ],
+      "core_synergies": [
+        "Card draw",
+        "Graveyard recursion",
+        "Artifact synergy"
+      ],
+      "curve_needs": [
+        "Smooth early drops",
+        "Mana rocks",
+        "Value creatures"
+      ],
+      "priorities": [
+        "Mana fixing",
+        "Card advantage",
+        "Graveyard recursion"
+      ],
+      "avoid": [
+        "Complex multicolor fixing"
+      ],
+      "confidence": 0.91,
+      "last_rationale": "Pick Amareth, the Lustrous to enhance card draw and value from permanent plays in GRUW midrange."
+    },
+    {
+      "colors": [
+        "R",
+        "B"
+      ],
+      "archetype_candidates": [
+        "Aggro",
+        "Combo"
+      ],
+      "core_synergies": [
+        "Exile synergy",
+        "Recursion",
+        "Creature bounce"
+      ],
+      "curve_needs": [
+        "Low to mid curve",
+        "Mana fixing",
+        "Disruption"
+      ],
+      "priorities": [
+        "Aggression",
+        "Ramp",
+        "Interaction"
+      ],
+      "avoid": [
+        "Heavy splash",
+        "Clunky spells"
+      ],
+      "confidence": 0.92,
+      "last_rationale": "Pick Wandering Archaic to amplify instant and sorcery disruption in RB aggro with recursion plans."
+    }
+  ],
+  "most_late_picked": [
+    [
+      "Aang, at the Crossroads",
+      1
+    ],
+    [
+      "Amareth, the Lustrous",
+      1
+    ],
+    [
+      "Ashad, the Lone Cyberman",
+      1
+    ],
+    [
+      "Aurelia, the Law Above",
+      1
+    ],
+    [
+      "Beluna's Gatekeeper",
+      1
+    ],
+    [
+      "Capricious Hellraiser",
+      1
+    ],
+    [
+      "Case of the Gateway Express",
+      1
+    ],
+    [
+      "Cosmic Cube",
+      1
+    ],
+    [
+      "Creative Technique",
+      1
+    ],
+    [
+      "Cruelclaw's Heist",
+      1
+    ],
+    [
+      "Crystal Dragon",
+      1
+    ],
+    [
+      "Elegy Acolyte",
+      1
+    ],
+    [
+      "Ghired, Conclave Exile",
+      1
+    ],
+    [
+      "Glimpse of Tomorrow",
+      1
+    ],
+    [
+      "Haliya, Guided by Light",
+      1
+    ],
+    [
+      "Illuna, Apex of Wishes",
+      1
+    ],
+    [
+      "Invasion of Kaladesh",
+      1
+    ],
+    [
+      "Jill, Shiva's Dominant",
+      1
+    ],
+    [
+      "Kotis, the Fangkeeper",
+      1
+    ],
+    [
+      "Lagrella, the Magpie",
+      1
+    ],
+    [
+      "Lonis, Cryptozoologist",
+      1
+    ],
+    [
+      "Lukka, Coppercoat Outcast",
+      1
+    ],
+    [
+      "Magmablood Archaic",
+      1
+    ],
+    [
+      "Merieke Ri Berit",
+      1
+    ],
+    [
+      "Orzhov Charm",
+      1
+    ]
+  ],
+  "decks": [
+    {
+      "seat": 1,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 32,
+      "color_identity": [
+        "G",
+        "R",
+        "W"
+      ],
+      "color_count": 3,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Plains": 4,
+        "Mountain": 3,
+        "Forest": 4
+      },
+      "source": "ai"
+    },
+    {
+      "seat": 2,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 32,
+      "color_identity": [
+        "B",
+        "G",
+        "U"
+      ],
+      "color_count": 3,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Island": 4,
+        "Swamp": 4,
+        "Forest": 3
+      },
+      "source": "ai"
+    },
+    {
+      "seat": 3,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 33,
+      "color_identity": [
+        "B",
+        "G",
+        "R"
+      ],
+      "color_count": 3,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Swamp": 3,
+        "Mountain": 3,
+        "Forest": 4
+      },
+      "source": "ai"
+    },
+    {
+      "seat": 4,
+      "mainboard_count": 40,
+      "unique_mainboard_count_including_basics": 32,
+      "color_identity": [
+        "B",
+        "U",
+        "W"
+      ],
+      "color_count": 3,
+      "land_count": 17,
+      "duplicate_nonbasic_cards": [],
+      "repeated_basic_lands": {
+        "Plains": 4,
+        "Island": 3,
+        "Swamp": 4
+      },
+      "source": "ai"
+    }
+  ]
+}

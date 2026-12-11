@@ -1,0 +1,54 @@
+// Cube Draft Lab - Seat 1
+// Mainboard
+1 Indomitable Creativity
+1 Elite Spellbinder
+1 Shifting Shadow
+1 Blur
+1 Villainous Wealth
+1 Depower
+1 Guardian of Faith
+1 Flickerwisp
+1 Anointed Peacekeeper
+1 Felothar, Dawn of the Abzan
+1 Automated Warfare System
+1 Obscura Charm
+1 Ornithopter of Paradise
+1 Compel Brutality
+1 Dream-Thief's Bandana
+1 Azorius Charm
+1 Helpful Hunter
+1 Arcbound Slith
+1 Sword of the Animist
+1 Valorous Stance
+1 Get Lost
+1 Gonti, Night Minister
+1 Kykar, Wind's Fury
+1 Witch Enchanter
+4 Island
+3 Swamp
+3 Mountain
+3 Forest
+3 Plains
+
+// Sideboard
+1 Mairsil, the Pretender
+1 Giant Killer
+1 Dion, Bahamut's Dominant
+1 The Legend of Kuruk
+1 Arcbound Crusher
+1 Reconnaissance Partition
+1 Venerated Stormsinger
+1 Fangkeeper's Familiar
+1 Mai and Zuko
+1 Blightwing Bandit
+1 Sunfall
+1 Blessed Ghoul
+1 Stingerback Terror
+1 Viscera Seer
+1 Hypergenesis
+1 Carrion Feeder
+1 Pompous Battlemage
+1 Gonti, Canny Acquisitor
+1 Kotis, the Fangkeeper
+1 Vat of Rebirth
+1 Pongify
